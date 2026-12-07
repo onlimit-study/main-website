@@ -6,128 +6,121 @@ description: |
 
 ## Hvad er ON LiMiT?
 
-ON LiMiT (Optimal Non-pharmacological LifeStyle Modifications in people
-with Type 2 diabetes), er et stort randomiseret kontrolleret
-interventionsstudie, der foregår i samarbejde med Steno Diabetes Centre
-i Aarhus, Odense og København, samt Københavns universitet og Bispebjerg
-hospital.
+ON LiMiT er et dansk forskningsprojekt, der undersøger, hvordan
+forskellige kosttyper og træning kan bidrage til at fastholde remission
+af type 2-diabetes efter et indledende vægttab.
 
-Forsøget har til formål at undersøge, hvorvidt det er muligt at opnå og
-vedligeholde remission af type 2-diabetes ved hjælp af vægttab og
-livsstilsændringer.
+::: callout-note
+## Hvad betyder remission af type 2-diabetes?
 
-Projektet løber fra 2025 til 2030 og involverer omkring 1.500 deltagere
-med type 2-diabetes.
+Remission betyder, at dit langtidsblodsukker (HbA1c) er kommet under
+grænsen for type 2-diabetes (48 mmol/mol) og har været det i mindst tre
+måneder, uden at du tager blodsukkersænkende medicin.
 
-## Hvorfor ON LiMiT?
+Remission betyder ikke nødvendigvis, at diabetes er helbredt, men er en
+tilstand, hvor sygdommen er velkontrolleret uden brug af medicin.
+:::
 
-Den stigende forekomst af type 2-diabetes lægger pres på
-sundhedssystemet og påvirker patienternes livskvalitet. I 2023 var der
-323.094 personer med type 2-diabetes i Danmark, og indenfor de sidste 12
-måneder er 25.001 personer diagnosticeret med sygdommen. Desuden
-estimeres, at yderligere 100.000 lever med udiagnosticeret type
-2-diabetes. Vægttab og livsstilsændringer har vist sig at kunne føre til
-remission, men der mangler viden om, hvordan remission bedst
-opretholdes.
+Vi ved fra tidligere videnskabelige undersøgelser, at særligt vægttab og
+livsstilsændringer kan føre til remission af type 2-diabetes. Vi mangler
+dog fortsat viden om, hvordan remission bedst fastholdes på længere
+sigt. I ON LiMiT undersøger vi derfor, om en kost med lavt eller moderat
+indhold af kulhydrat eventuelt kombineret med træning, hvor man får
+pulsen op, kan bidrage til af fastholde remission efter et indledende
+større vægttab. Målet er at skabe ny viden, som på sigt kan bidrage til
+bedre vejledning om livsstilsbehandling af mennesker med type
+2-diabetes.
 
-## Hvad er diabetesremission?
+## Sådan foregår ON LiMiT
 
-Remission defineres som målt HbA1C \<48 mmol/mol (langtidsblodsukker) i
-mindst 3 måneder efter ophør med diabetesmedicin.
-
-## Hvad går forsøget ud på?
-
-Deltagerne skal først igennem et 12-ugers vægttabsforløb ved hjælp af en
-meget lav-kalorie diæt, med henblik på at opnå et vægttab på mere end 10
-%. Efterfølgende bliver deltagerne tilfældigt fordelt i én af fire
+ON LiMiT varer to år (ca. 104 uger) og inkluderer 1500 deltagere. Hvis
+du deltager i projektet, bliver du ved lodtrækning fordelt til én af fem
 grupper:
 
--   En kulhydratreduceret diæt kombineret med træning
--   En kulhydratreduceret diæt uden træning
--   En kulhydratrig diæt kombineret med træning
--   En kulhydratrig diæt uden træning
+-   Gruppe 1: Kost med et lavt indhold af kulhydrat
+-   Gruppe 2: Kost med et moderat indhold af kulhydrat
+-   Gruppe 3: Kost med et lavt indhold af kulhydrat og træning
+-   Gruppe 4: Kost med et moderat indhold af kulhydrat og træning
+-   Den femte gruppe er en kontrolgruppe, hvor du fortsætter med din
+    sædvanlige diabetesbehandling.
 
-Deltagernes resultater sammenlignes med resultater fra forsøgspersoner
-der følger en standard behandling og som ikke har været igennem et
-vægttabsforløb.
+![](/images/groups-main.png)
 
-![Studiedesign](/images/study-design.png)
+Hvis du kommer i én af de fire interventionsgrupper, består dit forløb
+af tre faser:
 
-Læs mere om interventionen nedenfor:
+### Fast 1 - vægttab (12 uger)
 
-### Kostintervention
+I de første 12 uger følger du en meget lavkalorie diæt med
+måltidserstatninger. Du skal indtage seks måltidserstatninger og kan
+suppleres med op til 300 gram grøntsager om dagen, som tilsammen
+indeholder cirka 800 kalorier. Målet er, at du taber mere end 10% af din
+vægt.
 
-Målet er at opnå en 25 E% forskel i kulhydrat indtag mellem de to
-diæter.
+::: callout-note
+## Hvad er en meget lavkalorie diæt?
 
-Deltagerne på den kulhydratreducerede diæt skal indtage max 25-30 E% fra
-kulhydrat, mens deltagerne på den kulhydratrige diæt skal indtage mindst
-50-55 E% fra kulhydrat. Der vil ikke være nogle restriktioner i forhold
-til indtag af fedt, protein og kostfiber, men indtaget af tilsat sukker
-bør begrænset til \<5 E% i begge diæter.
+En meget lavkalorie diæt med måltidserstatninger indeholder alle de
+vitaminer, mineraler, proteiner og andre næringsstoffer, som kroppen har
+brug for. Derfor kan de i en begrænset periode erstatte den almindelige
+kost fuldstændigt.
 
-Deltagerne vil stadig blive vejledt i at inkludere anbefalinger for
-indtage af kulhydrat og fedt af høj kvalitet i henhold til kostråd for
-diabetes.
+Produkterne kommer som pulver, der blandes med vand. Der findes flere
+forskellige varianter, herunder kolde shakes, desserter, supper, grød,
+omelet og andre varme retter. Dette giver mulighed for variation i løbet
+af dagen.
+:::
 
-For at gøre diæterne mere bæredygtige, vil en stor del af især
-proteinindholdet være af ikke-animalsk oprindelse.
+I denne periode deltager du i otte gruppemøder med en diætist. Her får
+du vejledning og støtte til vægttabsforløbet og mulighed for at udveksle
+erfaringer med andre deltagere. Du skal fortsætte med dit sædvanlige
+aktivitetsniveau.
 
-### Træningsintervention
+::: callout-important
+## Vigtigt om din medicin
 
-Deltagerne instrueres i at deltage i tre træningssessioner om ugen,
-heraf to overvågede sessioner á 60-minutter og én uovervåget session,
-hvor et smartur bruges til at monitorere intensiteten.
+Når vægttabsforløbet begynder, sættes din blodsukkersænkende medicin og
+eventuel blodtrykssænkende medicin på pause i samråd med en læge. Du
+bliver fulgt tæt af projektets læger, og dit blodsukker og blodtryk
+bliver løbende kontrolleret af forsøgsstedet og ved egne hjemmemålinger,
+som meldes ind til forsøgsstedet.
 
-Træningen skal foregå ved en intensitet på over 70 % af maksimal puls
-og/eller opnå en score på mindst 7 på "Rate of Perceived
-Exertion-skalaen" (RPE). For modstandstræning svarer dette til at have
-1-3 gentagelser i reserve, eller en intensitet klassificeret som kraftig
-ifølge American College of Sports Medicine.
+Hvis der er behov for det, kan medicinsk behandling genoptages.
+Genoptagelse af medicin får ikke betydning for din videre deltagelse i
+projektet.
+:::
 
-Fokus vil være på højintensiv aerob træning udført i et intermitterende
-mønster fremfor en fast kombination af aerobe og
-modstandtræningsmodaliteter. Selvom en kombineret tilgang er mere
-effektiv til at reducere HbA1c end hver modalitet alene, prioriteres
-højintensiv aerob træning i tilfælde, hvor overholdelse af
-modstandstræning er en udfordring, eller hvor udgang til faciliteter
-ikke muliggør modstandstræning.
+### Fase 2 - opstart på diæt og eventuel træning (6 uger)
 
-## Forventede resultater
+Du begynder gradvist at spise almindelig mad igen og bliver introduceret
+til den kosttype, du er blevet tildelt ved lodtrækning: enten en kost
+med lavt indhold eller en kost med et moderat indhold af kulhydrat.
 
-Det primære formål er at undersøge hvor stor en procentdel af deltagerne
-der opnår medicinfri remission efter 104 uger (2 år), i gruppen med dem
-der får en kulhydratreduceret diæt kombineret med træning, sammenlignet
-med kontrolgruppen.
+For at blive fortrolig med din nye kost får du i denne periode leveret
+råvarer og opskrifter til 1-2 af dagens måltider, der passer til din
+kost. Projektets diætister underviser dig i at sammensætte måltider med
+det rette indhold af kulhydrat.
 
-Foruden vil der også blive undersøgt for andre parametre som ændring i
-HbA1c, tid til HbA1c over 48 mmol/mol, kropsvægt, enhver form for
-remission (med eller uden medicin), kliniske risikomarkører (talje
-omkreds, kropsfedt, blodtryk, blodlipider, nyrefunktion),
-glukosehomeostase, sundhedsøkonomi og miljøpåvirkning af diæterne.
+Hvis du også skal træne Du bliver langsomt introduceret til træning.
+Målet er et struktureret træningsprogram med tre træninger om ugen:
 
-## Fremtidig anvendelse
+-   To ugentlige holdtræninger med instruktør.
+-   Én ugentlig træning på egen hånd.
 
-Da vægttab er centralt for remission, vil vi teste en ny tilgang, hvor
-vi inducerer et betydeligt initialt vægttab vha. måltidserstatning
-indeholdende få kalorier, efterfulgt af sunde og bæredygtige kostregimer
-kombineret med struktureret træning for at opretholde remission. Vi
-bruger den seneste viden om kulhydratreduktion og træning til at
-forfølge brugen af en effektiv remissionsplan for mennesker med T2D, som
-vil vise sig at være både omkostningseffektiv, bæredygtig og acceptabel
-for enkeltpersoner og samfund. Vi forventer, at interventionen kan
-implementeres i Danmark såvel som andre lande med sammenlignelige
-sundhedssystemer.
+Træningen foregår med høj intensitet, hvor du får pulsen op og bliver
+forpustet. Du får under hele forløbet et gratis medlemskab til et
+fitnesscenter.
 
-Forhåbentlig vil forsøget medvirke til et mindsket behov for medicinsk
-behandling, et forbedret overordnet helbred, nye anbefalinger for
-livsstilsbaseret remission af T2D samt en omkostningseffektiv tilgang,
-der er implementer bar, skalerbar og acceptabel for T2D-patienter.
+### Fase 3 - Vedligeholdelse af diæt og træning (86 uger)
 
-## Bevilling
+I den sidste fase skal du selv købe ind og tilberede dine måltider efter
+principperne for den kosttype, du er blevet tildelt. Du vil fortsat få
+vejledning og støtte fra projektets diætister.
 
-ON LiMiT er finansieret af Novo Nordisk Fonden. Den bevilling udgør
-101.811.237 kr. Dette beløb dækker over kost og motionsinterventionen,
-samt løn til de ansatte.
+Hvis du er i en træningsgruppe, fortsætter du med tre ugentlige
+træninger: to holdtræninger med en instruktør og én træning på egen
+hånd.
 
-![](/images/nnf-logo.png)
+Gennem hele projektet følger vi din udvikling med planlagte
+undersøgelser og målinger, ligesom du vil modtage støtte fra diætister
+og instruktører.

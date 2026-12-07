@@ -1,207 +1,239 @@
 ---
 title: "Kan jeg deltage?"
 description: |
-  Hvis du har type 2 diabetes og vil deltage i projektet
+  Se om du kan deltage, og hvad deltagelse indebærer
 ---
 
-::: {.callout-note appearance="simple"}
-## Om deltagelse
+ON LiMiT er for dig, der har fået konstateret type 2-diabetes inden for
+de seneste 6 år og som ønsker at bidrage til forskning i, hvordan man
+med de rette livsstilsændringer kan opnå og fastholde type 2-diabetes
+remission.
 
-Vi vil gerne invitere dig til at deltage i et videnskabeligt projekt,
-hvor vi på baggrund af en livsstilsintervention med kost og motion vil
-undersøge, hvordan du opnår og fastholder remission af type-2 diabetes.
+Her kan du se, om du umiddelbart opfylder kriterierne for at deltage, og
+læse mere om, hvad din deltagelse indebærer.
 
-Remission betyder, at blodsukkeret er normalt uden brug af medicin, men
-at sygdommen kan komme igen, hvis livsstilen ændrer sig.
+## Hvem kan deltage
 
-Projektet er en del af ON LiMiT (Optimal Non-pharmacological LifeStyle
-Modifications in people with Type 2-diabetes), som er et
-forskningsprojekt gennemført i samarbejde mellem Steno Diabetes Center i
-Aarhus, Odense og København, Københavns Universitet og Bispebjerg
-Hospital.
+For at kunne deltage skal du opfylde alle følgende kriterier:
 
-Vi rekrutterer nu til vores pilotforsøg som foregår ved Steno Diabetes
-Center København i Herlev.
-:::
+-   Du har fået diagnosen type 2-diabetes
+-   Dit HbA1c (langtidsblodsukker) er mellem 36-86 mmol/mol
+-   Du har haft type 2-diabetes i højst 6 år
+-   Du er mellem 18-75 år\
+-   Dit BMI er 27 kg/m² eller højere
+-   Din vægt har været stabil de seneste 3 måneder (udsving på højst
+    cirka 3 kg)
 
-Hvis du er interesseret i at deltage, kan du læse en kort beskrivelse af
-projektet nedenfor. Du kan også læse den fulde deltagerinformation her:
+Du kan ikke deltage, hvis ét eller flere af følgende forhold gælder for
+dig:
 
--   [**Deltagerinformation**](/participants/info/deltagerinformation_onlimit_pilot_ver5_Feb_2026.pdf):
-    Detaljeret information om projektet.
+-   Du har fået insulin inden for de seneste 6 måneder. Kortvarig
+    insulinbehandling under en hospitalsindlæggelse på under 14 dage er
+    dog undtaget.
+-   Du har hjertesvigt med nedsat pumpefunktion i venstre hjertekammer.
+-   Du har haft en alvorlig sygdom i hjertet eller blodkarrene, for
+    eksempel en blodprop i hjertet eller hjernen, fået indsat en stent
+    eller fået en bypassoperation, eller du har åreforkalkning i benene.
+-   Du har en nyresygdom med nedsat nyrefunktion.
+-   Du har en fysisk sygdom, som forhindrer dig i at deltage i
+    projektets fysiske aktiviteter.
+-   Du har kostbehov eller fødevareallergier, som gør det umuligt at
+    følge den kost, der indgår i projektet. Følgende kosthensyn kan godt
+    imødekommes: glutenallergi, laktoseintolerance, vegetar samt minus
+    svinekød/fisk/skaldyr.
+-   Du er gravid, planlægger graviditet eller fertilitetsbehandling,
+    eller du kan blive gravid og bruger ikke prævention.
+-   Du har aktuel tvangsoverspisning (Binge Eating Disorder) eller den
+    forsøgsansvarlige læge har mistanke herom.
+-   Du deltager i eller planlægger at deltage i et andet klinisk forsøg,
+    for eksempel et forsøg med livsstilsændringer eller medicin. Der kan
+    også være andre helbredsmæssige forhold, der har betydning for, om
+    du kan deltage. Den endelige vurdering foretages af projektets
+    medarbejdere.
 
-Før du endelig beslutter, om du vil deltage, vil du blive tilbudt en
-samtale, hvor du vil få yderligere information og mulighed for at stille
-spørgsmål. Hvis du ønsker det, må du gerne tage en pårørende med til
-samtalen.
+## Hvad indebærer deltagelse?
 
-Det er frivilligt at deltage i projektet, og du kan til enhver tid
-trække dit samtykke tilbage uden at det får konsekvenser for din
-behandling. Tilmelding kan ske
-[her](https://onlimit.org/participants/signup/).
+Ved deltagelse i ON LiMiT vil du blive tilknyttet ét af fem
+studiecentre, hvor du skal kunne møde op:
 
-I løbet af 2026 og 2027 vil forsøget starte op i Aarhus, Odense samt
-flere steder i Københavnsområdet.
-
-## Information til deltagere i ON LiMiT pilotstudie
-
-Vi ved fra tidligere videnskabelige undersøgelser, at vægttab og
-livsstilsændringer kan føre til remission af type 2-diabetes. Remission
-defineres som et langtidsblodsukker (HbA1c) under 48 mmol/mol i mindst 3
-måneder uden brug af diabetesmedicin. Det vi mangler viden om, er
-hvordan vi fastholder remission på lang sigt. Formålet med dette projekt
-er derfor over en 1-årig periode at afprøve, om den remission, der opnås
-ved et indledende vægttab, kan fastholdes ved hjælp af sunde kostvaner
-og struktureret træning. I pilot studiet vil vi undersøge, hvordan du
-som deltager oplever kost- og træningsforløbet. Dine og andres
-erfaringer vil blive brugt til at tilrettelægge og optimere det
-efterfølgende 2-årige interventionsstudie.
-
-## Inklusions- og eksklusionskriterier
-
-For at kunne deltage i studiet skal du opfylde følgende:
-
--   Have type 2-diabetes og være i behandling med livsstilsændringer
-    og/eller diabetesmedicin og/eller GLP-1 receptor agonister (GLP-1RA)
-    (f.eks. Ozempic eller Trulicity)
--   Have et HbA1C mellem 36 og 86 mmol/mol
--   Have haft type 2-diabetes i højst 6 år
--   Være mellem 18 og 75 år gammel
--   Have et BMI på 27 kg/m² eller derover
-
-Du kan ikke deltage i studiet, hvis ét eller flere af følgende punkter
-gælder:
-
--   Du har været i insulinbehandling inden for de sidste 6 måneder
-    (uanset type)
--   Du har hjertesvigt (med en pumpefunktion \< 40 %) eller har
-    nyresygdom (eGFR \< 60 ml/min) og er i behandling med eller skal
-    starte behandling med SGLT-2 hæmmer
--   Du har en fysisk sygdom eller psykisk sygdom, der forhindrer
-    deltagelse
--   Du har kostrestriktioner eller fødevareallergier, der forhindrer dig
-    i at følge diæten
--   Du har misbrug af alkohol eller stoffer
--   Du er gravid, planlægger graviditet eller er i fertilitetsbehandling
--   Du har fået diagnosticeret tvangsoverspisning (BED)
--   Du deltager i eller planlægger at deltage i andre kliniske forsøg
-    med livsstils- eller medicinsk behandling
--   Hvis dit HbA1C er ≥ 60 mmol/mol, og du er i behandling med to eller
-    flere diabetesmediciner, kan du ikke deltage, hvis du samtidig har
-    en positiv GAD65-test og/eller et stimuleret C-peptid-niveau på \<
-    800 pM
-
-## Plan for projektet
-
-Projektet varer 1 år (52 uger) og består af tre faser, der kombinerer
-kost, træning og tæt støtte.
-
-![Projektfigur](/images/study-design-participant-info.png)
-
-### Fase 1 – Vægttabsfase (12 uger)
-
-Ved opstart af fase 1 vil du i samråd med din læge stoppe med
-diabetesmedicin og eventuel blodtrykssænkende medicin. Vi følger dit
-blodsukker tæt gennem hele projektet med blodsukkermålinger (sensor og
-fingerprik) samt måling af langtidsblodsukker (HbA1c) hver 3. måned.
-Hvis dit langtidsblodsukkeroverstiger 53 mmol/mol, kontakter vi dig og
-din praktiserende læge, som vil vurdere behovet for behandling.
-Projektet følger de nationale retningslinjer, og du kan altid kontakte
-projektpersonalet, hvis du har spørgsmål eller bekymringer. Du skal
-følge en lavkaloriediæt med måltidserstatning (NUPO), med det formål at
-tabe dig mindst 10% af din nuværende vægt. Du vil både i fase 1 og 2
-deltage i gruppemøder, som afholdes af en diætist, hvor du får støtte,
-viden og mulighed for at dele dine erfaringer med andre deltagere. Du
-skal opretholde dit normale aktivitetsniveau i denne fase. 
-
-### Fase 2 – Opstart på diæt og træning (6 uger)
-
-Ugen før du begynder fase 2, skal du deltage i et 2 timers gruppemøde.
-Her vil du få at vide, om du skal følge en kost med et moderat til højt
-indhold af kulhydrat, eller om du skal følge en kost med lavt indhold af
-kulhydrat. Dette afgøres ved lodtrækning. I løbet af de 6 uger overgår
-du gradvist til almindelig mad, samtidig med at du introduceres til din
-tildelte diæt. I denne fase vil du modtage måltidskasser, som lærer dig
-at sammensætte og tilberede måltider efter den tildelte diæt. Du vil
-også skulle begynde at træne 3 gange om ugen. To af disse træninger er
-gruppebaserede og ledes af instruktører fra PureGym-centret Stålen i
-Herlev. Du skal varetage den tredje træning på egen hånd. Du får stillet
-et gratis medlemskab til PureGym til rådighed i denne fase samt i fase
-3. Du skal træne med høj intensitet, hvilket vil sige, at du får pulsen
-op og vil blive forpustet under træningen. Træningsinstruktørerne vil
-hjælpe dig med at finde den rigtige intensitet for træningen.
-
-### Fase 3 – Vedligeholdelse af diæt og træning (34 uger)
-
-Du skal fortsætte med at spise i overensstemmelse med din tildelte diæt,
-og du skal bruge din viden fra fase 2 til selv at stå for indkøb og
-madlavning. De to ugentlige holdtræninger med instruktør og din
-individuelle træning fortsætter, og du vil fortsat få betalt dit
-medlemskab i PureGym. Du vil løbende blive støttet af diætister og
-træningsinstruktører.
+-   Steno Diabetes Center Aarhus (SDCA), Palle Juul-Jensens Blvd. 11,
+    indgang A, 8200 Aarhus N.
+-   Steno Diabetes Center Odense (SDCO), Kløvervænget 10, indgang
+    112, 3. etage, 5260 Odense.
+-   Steno Diabetes Center Copenhagen (SDCC), Borgmester Ib Juuls Vej 83,
+    2730 Herlev.
+-   Institut for Klinisk Medicin ved Københavns Universitet, Bispebjerg
+    og Frederiksberg Hospital (BH), Bispebjerg Bakke 23, 2400 København.
+-   Institut for Idræt og Ernæring ved Københavns Universitet (NEXS),
+    Rolighedsvej 26, 1958 Frederiksberg C.
 
 ### Besøg og tidsforbrug
 
-I løbet af de 52 uger som projektet varer, skal du møde op til 10
-forsøgsdage på Steno Diabetes Center Copenhagen i Herlev. Der vil ud
-over screeningsbesøget være 3 korte besøg (ca. 30 minutter per besøg), 2
-mellemlange besøg (ca. 4,5 timer per besøg) og 4 lange besøg (ca. 7
-timer per besøg). Du skal møde fastende til de mellemlange og lange
-besøg. Du vil sammen med en projektmedarbejder planlægge dine
-forsøgsdage, så de passer med din kalender. Du skal derudover møde op
-til 2 langtidsblodsukkermålinger, når der er gået cirka 30 og 42 uger.
-Du vil også skulle deltage i 5 gruppeinterviews gennem projektperioden.
-Figuren nedenfor viser varigheden af de enkelte besøgsdage samt hvornår
-de er placeret i projektforløbet. Hvis du ønsker at læse om hvert enkelt
-besøg, kan du finde mere information i den fulde deltagerinformation som
-du kan hente på toppen af siden.
+ON LiMiT projektet varer to år (104 uger). I løbet af projektet skal du
+møde op til otte planlagte besøg på det studiecenter, du bliver
+tilknyttet.
 
-![Projektfigur](/images/study-activities-participant-info.png)
+![](/images/timeline-main.png)
 
-### Målinger i hjemmet
+Besøgene ligger fordelt over de to år og varierer i længde og indhold:
 
-Foruden de 10 besøg skal du også udføre følgende hjemmemålinger:
+-   1 besøg på ca. 1,5 time
+-   1 besøg på ca. 6-7 timer (SDCA, SDCO, Bispebjerg Hospital) eller ca.
+    3 timer (SDCC, NEXS)
+-   3 besøg på ca. 2,5-3 timer
+-   2 besøg på ca. 30 minutter
+-   1 besøg a ca. 15 minutter
+-   Løbende blodprøver af dit langtidsblodsukker (HbA1c)
 
--   Blodsukker: Fingerprik to dage i træk før hvert hovedmåltid og ved
-    sengetid i udvalgte uger.
--   Blodtryk: Måles, når du er i ro, tre gange om morgenen og aftenen i
-    udvalgte uger. Resultater uploades til appen.
--   Vægt: Minimum én gang om ugen om morgenen på en elektronisk vægt.
--   Smartur: Registrerer træningspas og puls.
--   Kostindtag: Fra og med uge 15 udfyldes hver anden uge et spørgeskema
-    om kostvaner.
--   Øvrige prøver: I forbindelse med besøg 1, 5, 7 og 9 får du
-    instruktion i hjemmemålinger og prøver, som skal medbringes til
-    besøg 4, 6, 8 og 10.
+Besøgene planlægges sammen med en projektmedarbejder, så de så vidt
+muligt passer ind i din hverdag.
 
-Du skal uploade data om blodsukker, blodtryk, vægt og intensitet af dine
-træninger via en studieapp. Det er kun projektteamet, der kan se dine
-resultater. Som nævnt ovenfor, så skal de øvrige prøver medbringes i
-forbindelse med dine besøg.
+**Derudover kan der være aktiviteter som indgår som en del af din
+tildelte gruppe:**
+
+I løbet af de første 12 uger vil du også deltage i ca. 8
+kostvejledninger af en times varighed ved gruppemøder. Hvis du bliver
+fordelt til en træningsgruppe, skal du desuden deltage i træning to
+gange om ugen i fitnesscenter. Disse aktiviteter kommer ud over de
+planlagte besøg.
+
+Hvis du ønsker at læse yderligere om hvert enkelt besøg, kan du finde
+mere information i den fulde deltagerinformation.
+
+-   [**Deltagerinformation**](/participants/info/deltagerinformation_onlimit_pilot_ver5_Feb_2026.pdf)
+
+## Mulighed for ekstra undersøgelse med måltidstest (MMTT)
+
+Ved SDCA, SDCO og Bispebjerg Hospital indgår en måltidstest (Mixed Meal
+Tolerance Test, MMTT) som en del af det første længere besøg.
+
+Ved undersøgelsen får du serveret et standardiseret måltid, hvorefter
+der over fire timer tages flere blodprøver. Testen bruges til at
+undersøge, hvordan kroppen reagerer på et måltid, herunder hvordan dit
+blodsukker og forskellige hormoner ændrer sig.
+
+Derudover vil et udvalg af ca. 250 deltagere få tilbud om at gentage
+måltidstesten på to senere tidspunkter i projektet. Hvis du ønsker at
+deltage i denne ekstra undersøgelse, vil to af dine planlagte længere
+besøg blive forlænget til ca. 6–7 timer. Hvis det bliver for lang en
+dag, kan måltidstesten efter aftale i stedet gennemføres på en separat
+dag.
+
+## Målinger hjemme
+
+Ud over de planlagte besøg skal du løbende foretage forskellige målinger
+og prøver derhjemme. Det hjælper os med at følge din udvikling gennem
+projektet og bidrager til at sikre, at din deltagelse forløber trygt. Du
+får udleveret det nødvendige udstyr og grundig instruktion i, hvordan du
+udfører målingerne.
+
+-   Blodsukker: Måles med fingerprik over to dage i træk i udvalgte
+    uger.
+-   Blodtryk: Måles morgen og aften i udvalgte uger.
+-   Vægt: Måles én gang om ugen.
+-   Smartur: Registrerer blandt andet puls og træning (kun for deltagere
+    i træningsgruppen).
+-   Kostvaner: Du udfylder løbende spørgeskemaer om dine kostvaner.
+-   Afførings- og urinprøver: Du skal indsamle prøver derhjemme på
+    udvalgte tidspunkter i projektet.
+
+Du registrerer dine målinger via studieappen, hvor du også kan følge med
+i dine opgaver. Det er kun projektteamet, der har adgang til dine
+resultater. Vi følger løbende dine målinger og kontakter dig, hvis
+resultaterne kræver opfølgning eller handling.
 
 ## Fordele ved at deltage i projektet
 
-Projektet undersøger, hvordan forskellige kosttyper kombineret med
-højintensitetstræning kan støtte og fastholde remission af type
-2-diabetes. Din deltagelse bidrager til ny viden om fordele og
-udfordringer ved forskellige kosttyper i kombination med træning. Uanset
-hvilken gruppe du tilhører, vil du modtage støtte og vejledning i sund
-og bæredygtig kost, vægttab og træning. Projektet har fokus på et stort
-indledende vægttab, stabilt blodsukker og langsigtet remission.
+Fordele for alle deltagere
 
-Som deltager får du gratis kost- og træningsforløb samt udstyr til
-hjemmemålinger, herunder vægt, smartur og blodtryksmåler, som du kan
-beholde efter projektets afslutning. Derudover får du gratis
-måltidskasser i 6 uger og medlemskab til PureGym i 40 uger. Hvis du
-ønsker det, kan du få oplyst dine resultater og helbredsoplysninger, og
-du vil blive informeret om de samlede resultater, når pilotprojektet
-afsluttes.
+-   Du vil have adgang til et team af læger, diætister, forskere og
+    andet sundhedsfagligt personale, som følger dig tæt gennem hele
+    projektet.
+-   Du får fulgt din udvikling gennem planlagte undersøgelser og
+    målinger i løbet af de to år.
+-   Du bidrager til ny viden om kostens og fysisk aktivitets betydning
+    for muligheden for at opnå remission hos personer med type
+    2-diabetes.
+-   Du bidrager til forskning, der kan føre til bedre
+    behandlingsmuligheder og støtte til mennesker med type 2-diabetes.
+-   Du får ved projektets afslutning mulighed for at få oplyst dine
+    helbredsoplysninger og resultater fra scanninger og prøver.
 
-Pilotforsøget udføres på Steno Diabetes Center Copenhagen, Borgmester Ib
-Juuls Vej 83, 2730 Herlev.
+Hvis du bliver fordelt til en kostgruppe
 
-## Kontaktoplysninger
+-   Du får 12 ugers gratis meget lavkalorie diæt.
+-   Du får gratis måltidskasser med råvarer og opskrifter til 1–2
+    måltider dagligt i seks uger.
+-   Du får et individuelt tilpasset kostforløb med støtte og vejledning
+    fra projektets diætister.
 
-Anne-Ditte Termannsen, Borgmester Ib Juuls Vej 83, 2730 Herlev
+Hvis du bliver fordelt til en træningsgruppe
 
-Email: anne-ditte.termannsen\@regionh.dk
+-   Du får gratis medlemskab til fitnesscenter i 92 uger.
+-   Du får mulighed for at deltage i superviseret træning med
+    instruktører og andre deltagere i projektet.
+-   Du får udleveret et smartur, som blandt andet kan registrere din
+    puls og træning.
+
+Hvis du bliver fordelt til kontrolgruppen
+
+-   Du fortsætter din sædvanlige behandling hos egen læge og skal ikke
+    stoppe din diabetesmedicin som led i projektet.
+-   Du deltager i planlagte undersøgelser på studiecentret, som bidrager
+    til vigtig forskning i behandlingen af type 2-diabetes.
+-   Når du har gennemført de to år i projektet, får du tilbud om et
+    gratis tre måneders digitalt livsstilsforløb hos Diætisthuset med
+    individuel vejledning fra en autoriseret diætist og løbende
+    opfølgning.
+
+## Tilmelding
+
+Er du interesseret i at deltage i ON LiMiT, og opfylder du de
+overordnede kriterier for deltagelse? Så kan du udfylde vores
+tilmeldingsformular.
+
+Vil du gerne have et mere detaljeret indblik i, hvad det indebærer at
+deltage i ON LiMiT? I vores deltagerinformation kan du læse mere om
+projektets forløb, undersøgelser og de praktiske forhold ved deltagelse.
+
+-   [**Deltagerinformation**](/participants/info/deltagerinformation_onlimit_pilot_ver5_Feb_2026.pdf)
+
+## Sådan foregår tilmelding
+
+1.  Udfyld tilmeldingsformularen
+
+Klik på knappen nedenfor, og udfyld formularen med dine oplysninger. Når
+du har indsendt formularen, får du en bekræftelse på skærmen samt et
+link, hvor du kan booke en tid til en telefonisk samtale.
+
+2.  Book en telefonisk forsamtale
+
+Via linket kan du selv vælge et tidspunkt, der passer ind i din
+kalender, til en telefonisk samtale på ca. 30 minutter med en
+medarbejder fra projektet. Under samtalen får du mulighed for at høre
+mere om ON LiMiT, stille spørgsmål og tale med os om, hvorvidt du
+umiddelbart opfylder kriterierne for at kunne deltage i projektet.
+
+3.  Tag stilling til, om du ønsker at deltage
+
+Efter forsamtalen og den videre information om projektet kan du i ro og
+mag overveje, om du ønsker at deltage. Det er helt frivilligt at
+deltage, og du giver først dit samtykke senere i forløbet, når du har
+modtaget grundig information om projektet og haft mulighed for at stille
+spørgsmål. Du kan til enhver tid vælge ikke at deltage eller trække dit
+samtykke tilbage. Klik her for tilmelding.
+
+## Har du spørgsmål?
+
+Hvis du har spørgsmål til ON LiMiT eller gerne vil høre mere, inden du
+tilmelder dig, er du meget velkommen til at kontakte projektteamet på
+dit nærmeste studiested.
+
+Steno Diabetes Center Aarhus (SDCA) Telefon: +45 20 64 78 91 eller +45
+20 60 15 52 E-mail: onlimit\@auh.rm.dk
+
+Steno Diabetes Center Odense (SDCO) Telefon: +45 20 26 08 13 E-mail:
+onlimit.sdco.forskning\@rsyd.dk
+
+Steno Diabetes Center Copenhagen (SDCC) Telefon: +45 21 47 18 16 E-mail:
+onlimit.stenodiabetescentercopenhagen\@regionh.dk
