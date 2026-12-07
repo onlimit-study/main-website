@@ -5,36 +5,42 @@ description: |
 ---
 
 Remission af type 2-diabetes er et begreb, der er opstået indenfor de
-sidste 5-10 år, men har i princippet altid eksisteret. Remission hos en
-person med type 2-diabetes er defineret ved, at vedkommende har et HbA1c
-under 48 mmol/mol i mindst tre måneder uden brug af glukosesænkende
-medicin.(1) Det er vigtigt at understrege, at remission ikke er det
-samme som reversion, altså en form for ”helbredelse”, men en tilstand,
-hvor sygdommen er velkontrolleret uden brug af medicin. Tilbagefald kan
+sidste 5-10 år, men har i princippet altid eksisteret.
+
+Remission hos en person med type 2-diabetes er defineret ved, at
+vedkommende har et HbA1c under 48 mmol/mol i mindst tre måneder uden
+brug af glukosesænkende medicin (1).
+
+Det er vigtigt at understrege, at remission ikke er det samme som
+reversion, altså en form for ”helbredelse”, men en tilstand, hvor
+sygdommen er velkontrolleret uden brug af medicin. Tilbagefald kan
 forekomme, især hvis vægten stiger eller livsstilsændringer ikke
 fastholdes.
 
 ## Vægttab er nøglen til remission
 
 Den vigtigste enkeltfaktor for at opnå remission er et betydeligt
-vægttab. Interventionsstudier har vist, at op mod 80% af personer med
-type 2-diabetes og overvægt kan bringes i remission, hvis de opnår og
-vedligeholder et vægttab på 15 kg eller mere.(2) Remission optræder især
-hos personer med overvægt og med relativt kort sygdomsvarighed (\< 6
-år).\
+vægttab.
+
+Interventionsstudier har vist, at op mod 80% af personer med type
+2-diabetes og overvægt kan bringes i remission, hvis de opnår og
+vedligeholder et vægttab på 15 kg eller mere (2). Remission optræder
+især hos personer med overvægt og med relativt kort sygdomsvarighed (\<
+6 år).
+
 Vi vil gerne fremhæve tre studier, der illustrerer effekten af
-nonfarmakologisk behandling på remission:\
-LookAHEAD (USA, n=4503)(3): Undersøgte en intensiv livsstilsintervention
-(kost med lavt fedtindhold og motion) vs. sædvanlig rådgivning over fire
-år. Remissionsraten var beskeden (7,3 % vs. 2,0 %), og effekten aftog
-med tiden, bl.a. pga. faldende efterlevelse.\
-DIRECT (UK, n=298)(2): Anvendte total diæterstatning i 12 uger med
-efterfølgende struktureret øgning af kostindtag og støtte. Her var
-resultaterne markante, remission hos 46 % efter ét år, 36 % efter to år
-og 13 % efter fem år (vs. 3–4 % i kontrolgruppen).\
-DIADEM-1 (Qatar, n=147)(4): Med samme tilgang som DIRECT fandtes en
-1-års remissionsrate på 61 % i interventionsgruppen vs. 12 % i
-kontrolgruppen i en Arabisk population.\
+nonfarmakologisk behandling på remission: - LookAHEAD (USA, n=4503)(3):
+Undersøgte en intensiv livsstilsintervention (kost med lavt fedtindhold
+og motion) vs. sædvanlig rådgivning over fire år. Remissionsraten var
+beskeden (7,3 % vs. 2,0 %), og effekten aftog med tiden, bl.a. pga.
+faldende efterlevelse. - DIRECT (UK, n=298)(2): Anvendte total
+diæterstatning i 12 uger med efterfølgende struktureret øgning af
+kostindtag og støtte. Her var resultaterne markante, remission hos 46 %
+efter ét år, 36 % efter to år og 13 % efter fem år (vs. 3–4 % i
+kontrolgruppen). - DIADEM-1 (Qatar, n=147)(4): Med samme tilgang som
+DIRECT fandtes en 1-års remissionsrate på 61 % i interventionsgruppen
+vs. 12 % i kontrolgruppen i en Arabisk population.
+
 Samlet set viser forskningen, at et stort vægttab – især når det sker
 tidligt i sygdomsforløbet og kombineres med struktureret støtte –
 markant øger chancen for remission.
@@ -42,28 +48,34 @@ markant øger chancen for remission.
 ## Betydningen af kosten sammensætning
 
 Ud over kalorieindtag kan kostens makronæringsstofsammensætning have
-betydning. Der er fortsat debat om, hvorvidt en kulhydratreduceret kost
-eller en kost efter de officielle kostråd (mere kulhydrat) er mest
-hensigtsmæssig (5). Danske og internationale studier har vist, at begge
-kosttyper kan give forbedret glykæmisk kontrol og vægttab (5). Dog har
-resultater fra det danske studie, Cut-DK, vist at en kost med højere
-protein og lavere kulhydrat kan forbedre insulinrespons og reducere
-leverfedt uafhængigt af vægttab (6). Der er derfor behov for yderligere
-forskning i, hvilken koststrategi der bedst understøtter vedligeholdelse
-af remission.
+betydning. Der er fortsat debat om, hvorvidt en kost med lavt indhold af
+kulhydrat eller en kost efter de officielle kostråd (moderat kulhydrat)
+er mest hensigtsmæssig (5).
+
+Danske og internationale studier har vist, at begge kosttyper kan give
+forbedret glykæmisk kontrol og vægttab (5). Dog har resultater fra det
+danske studie, Cut-DK, vist at en kost med højere protein og lavere
+kulhydrat kan forbedre insulinrespons og reducere leverfedt uafhængigt
+af vægttab (6).
+
+Der er derfor behov for yderligere forskning i, hvilken koststrategi der
+bedst understøtter vedligeholdelse af remission.
 
 ## Motionens rolle
 
 Fysisk aktivitet er et stærkt supplement til kostintervention.
+
 Højintensiv træning, en kombination af konditions- og styrketræning, har
 i flere interventionsstudier vist at øge insulinfølsomheden og reducerer
-visceralt fedt, der er stærkt forbundet til remission. Danske
-interventioner som U-TURN (7) og DOSE-EX (8) har vist, at tre ugentlige
-sessioner af højintensiv træning kombineret med hypokalorisk kost kan
-reducere behovet for medicin og fremme remission hos patienter med kort
-sygdomsvarighed. Der er dog ingen viden om hvordan motion påvirker
-vedligeholdelse af remission eller hvad betydningen er når både kost og
-motion kombineres.
+visceralt fedt, der er stærkt forbundet til remission.
+
+Danske interventioner som U-TURN (7) og DOSE-EX (8) har vist, at tre
+ugentlige sessioner af højintensiv træning kombineret med lavkalorie
+diæt kan reducere behovet for medicin og fremme remission hos patienter
+med kort sygdomsvarighed.
+
+Der er dog ingen viden om hvordan motion påvirker vedligeholdelse af
+remission eller hvad betydningen er når både kost og motion kombineres.
 
 ## Hvad kan man forvente i klinikken?
 
@@ -80,7 +92,8 @@ undersøgt.
 Remission af type 2-diabetes er en realistisk behandlingsmålsætning hos
 personer med kort sygdomsvarighed og overvægt. Nonfarmakologisk
 behandling i form af betydeligt vægttab, sund kost og regelmæssig motion
-er nøglen.\
+er nøglen.
+
 For praktiserende læger kan det betyde, at patienter motiveres til at se
 remission som et muligt mål, og at henvisning til strukturerede
 livsstilsprogrammer kan være et vigtigt supplement til den

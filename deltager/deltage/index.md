@@ -97,12 +97,6 @@ Er du interesseret i at deltage i ON LiMiT, og opfylder du de
 overordnede kriterier for deltagelse? Så kan du udfylde vores
 tilmeldingsformular.
 
-Vil du gerne have et mere detaljeret indblik i, hvad det indebærer at
-deltage i ON LiMiT? I vores deltagerinformation kan du læse mere om
-projektets forløb, undersøgelser og de praktiske forhold ved deltagelse.
-
--   [**Deltagerinformation**](/includes/deltager-information.pdf)
-
 ## Sådan foregår tilmelding
 
 **1. Udfyld tilmeldingsformularen**
@@ -221,6 +215,14 @@ Du registrerer dine målinger via studieappen, hvor du også kan følge med
 i dine opgaver. Det er kun projektteamet, der har adgang til dine
 resultater. Vi følger løbende dine målinger og kontakter dig, hvis
 resultaterne kræver opfølgning eller handling.
+
+## Vil gerne vide mere?
+
+Vil du gerne have et mere detaljeret indblik i, hvad det indebærer at
+deltage i ON LiMiT? I vores deltagerinformation kan du læse mere om
+projektets forløb, undersøgelser og de praktiske forhold ved deltagelse.
+
+-   [**Deltagerinformation**](/includes/deltager-information.pdf)
 
 ## Har du spørgsmål?
 
