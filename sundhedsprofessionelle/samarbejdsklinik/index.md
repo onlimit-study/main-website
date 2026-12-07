@@ -9,9 +9,10 @@ samarbejde om at rekruttere deltagere til ON LiMiT.
 
 Som samarbejdsklinik kan du:
 
-1.  **Del information om ON LiMiT:** Videredele informationsmateriale
-    til relevante patienter f.eks. via et postkort, plakat eller info
-    skærm. Find materialer her.
+1.  **Dele information om ON LiMiT:** Videredele informationsmateriale
+    til relevante patienter f.eks. via et postkort, plakat eller på
+    infoskærm. Find materialer
+    [her](www.onlimit.org/sundhedsprofessionelle/materialebank)
 2.  **Bliv rekrutteringssamarbejdsklinik:** Hjælpe med systematisk
     rekruttering af deltagere.
 
@@ -43,7 +44,7 @@ registrere tilmeldinger og kontakte klinikken efterfølgende.
 Tilmeldingen er først registreret, når du har trykket på “Submit” og du
 får beskeden: “Tak for din tilmelding til ON LiMiT”.
 
-[Tilmeld klinik]()
+[Tilmeld klinik](https://redcap.au.dk/surveys/?s=JRTJE78NFR3CKFWK)
 
 Du vil senest en uge efter tilmeldingen modtage en bekræftelsesmail.
 
