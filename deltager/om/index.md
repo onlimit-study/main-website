@@ -1,14 +1,17 @@
 ---
 title: "Om ON LiMiT"
 description: |
-  Omkring projektet
+  Bliv klogere på hvad projektet går ud på
 ---
 
 ## Hvad er ON LiMiT?
 
 ON LiMiT er et dansk forskningsprojekt, der undersøger, hvordan
-forskellige kosttyper og træning kan bidrage til at fastholde remission
+forskellige kosttyper og motion kan bidrage til at fastholde remission
 af type 2-diabetes efter et indledende vægttab.
+
+ON LiMiT kan derfor blive din vej til at blive medicin-fri med kost og
+motion.
 
 ::: callout-note
 ## Hvad betyder remission af type 2-diabetes?
@@ -17,19 +20,21 @@ Remission betyder, at dit langtidsblodsukker (HbA1c) er kommet under
 grænsen for type 2-diabetes (48 mmol/mol) og har været det i mindst tre
 måneder, uden at du tager blodsukkersænkende medicin.
 
-Remission betyder ikke nødvendigvis, at diabetes er helbredt, men er en
-tilstand, hvor sygdommen er velkontrolleret uden brug af medicin.
+Remission betyder ikke nødvendigvis, at din diabetes er helbredt, men er
+en tilstand, hvor sygdommen er velkontrolleret uden brug af medicin.
 :::
 
 Vi ved fra tidligere videnskabelige undersøgelser, at særligt vægttab og
 livsstilsændringer kan føre til remission af type 2-diabetes. Vi mangler
 dog fortsat viden om, hvordan remission bedst fastholdes på længere
-sigt. I ON LiMiT undersøger vi derfor, om en kost med lavt eller moderat
-indhold af kulhydrat eventuelt kombineret med træning, hvor man får
-pulsen op, kan bidrage til af fastholde remission efter et indledende
-større vægttab. Målet er at skabe ny viden, som på sigt kan bidrage til
-bedre vejledning om livsstilsbehandling af mennesker med type
-2-diabetes.
+sigt.
+
+I ON LiMiT undersøger vi derfor, om en kost med lavt eller moderat
+indhold af kulhydrat kombineret med motion, hvor man får pulsen op, kan
+bidrage til af fastholde remission efter et indledende vægttab.
+
+Målet er at skabe ny viden, som på sigt kan bidrage til bedre behandling
+af mennesker med type 2-diabetes.
 
 ## Sådan foregår ON LiMiT
 
@@ -39,21 +44,21 @@ grupper:
 
 -   Gruppe 1: Kost med et lavt indhold af kulhydrat
 -   Gruppe 2: Kost med et moderat indhold af kulhydrat
--   Gruppe 3: Kost med et lavt indhold af kulhydrat og træning
--   Gruppe 4: Kost med et moderat indhold af kulhydrat og træning
--   Den femte gruppe er en kontrolgruppe, hvor du fortsætter med din
-    sædvanlige diabetesbehandling.
+-   Gruppe 3: Kost med et lavt indhold af kulhydrat og motion
+-   Gruppe 4: Kost med et moderat indhold af kulhydrat og motion
+-   Gruppe 5: kontrolgruppe, hvor du fortsætter med din sædvanlige
+    diabetesbehandling.
 
 ![](/images/groups-main.png)
 
-Hvis du kommer i én af de fire interventionsgrupper, består dit forløb
-af tre faser:
+Hvis du kommer i én af de fire interventionsgrupper (gruppe 1-4), består
+dit forløb af tre faser:
 
-### Fast 1 - vægttab (12 uger)
+### Fase 1 - vægttab (12 uger)
 
-I de første 12 uger følger du en meget lavkalorie diæt med
+I de første 12 uger følger du en lavkalorie diæt med
 måltidserstatninger. Du skal indtage seks måltidserstatninger og kan
-suppleres med op til 300 gram grøntsager om dagen, som tilsammen
+supplere med op til 300 gram grøntsager om dagen, som tilsammen
 indeholder cirka 800 kalorier. Målet er, at du taber mere end 10% af din
 vægt.
 
@@ -90,7 +95,7 @@ Genoptagelse af medicin får ikke betydning for din videre deltagelse i
 projektet.
 :::
 
-### Fase 2 - opstart på diæt og eventuel træning (6 uger)
+### Fase 2 - opstart på diæt og eventuel motion (6 uger)
 
 Du begynder gradvist at spise almindelig mad igen og bliver introduceret
 til den kosttype, du er blevet tildelt ved lodtrækning: enten en kost
@@ -101,8 +106,9 @@ råvarer og opskrifter til 1-2 af dagens måltider, der passer til din
 kost. Projektets diætister underviser dig i at sammensætte måltider med
 det rette indhold af kulhydrat.
 
-Hvis du også skal træne Du bliver langsomt introduceret til træning.
-Målet er et struktureret træningsprogram med tre træninger om ugen:
+Hvis du også skal dyrke motion, bliver langsomt introduceret til
+træning. Målet er et struktureret træningsprogram med ca. tre træninger
+om ugen:
 
 -   To ugentlige holdtræninger med instruktør.
 -   Én ugentlig træning på egen hånd.

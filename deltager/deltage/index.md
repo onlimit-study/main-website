@@ -5,12 +5,10 @@ description: |
 ---
 
 ON LiMiT er for dig, der har fået konstateret type 2-diabetes inden for
-de seneste 6 år og som ønsker at bidrage til forskning i, hvordan man
-med de rette livsstilsændringer kan opnå og fastholde type 2-diabetes
-remission.
+de seneste 6 år og som ønsker at blive medicin-fri med kost og motion.
 
-Her kan du se, om du umiddelbart opfylder kriterierne for at deltage, og
-læse mere om, hvad din deltagelse indebærer.
+Her kan du se, om du opfylder kriterierne for at deltage, og læse mere
+om, hvad din deltagelse indebærer.
 
 ## Hvem kan deltage
 
@@ -20,7 +18,7 @@ For at kunne deltage skal du opfylde alle følgende kriterier:
 -   Dit HbA1c (langtidsblodsukker) er mellem 36-86 mmol/mol
 -   Du har haft type 2-diabetes i højst 6 år
 -   Du er mellem 18-75 år\
--   Dit BMI er 27 kg/m² eller højere
+-   Dit BMI er 27 eller højere
 -   Din vægt har været stabil de seneste 3 måneder (udsving på højst
     cirka 3 kg)
 
@@ -29,7 +27,7 @@ dig:
 
 -   Du har fået insulin inden for de seneste 6 måneder. Kortvarig
     insulinbehandling under en hospitalsindlæggelse på under 14 dage er
-    dog undtaget.
+    undtaget.
 -   Du har hjertesvigt med nedsat pumpefunktion i venstre hjertekammer.
 -   Du har haft en alvorlig sygdom i hjertet eller blodkarrene, for
     eksempel en blodprop i hjertet eller hjernen, fået indsat en stent
@@ -39,17 +37,99 @@ dig:
     projektets fysiske aktiviteter.
 -   Du har kostbehov eller fødevareallergier, som gør det umuligt at
     følge den kost, der indgår i projektet. Følgende kosthensyn kan godt
-    imødekommes: glutenallergi, laktoseintolerance, vegetar samt minus
+    imødekommes: glutenallergi, laktoseintolerance, vegetar samt ingen
     svinekød/fisk/skaldyr.
--   Du er gravid, planlægger graviditet eller fertilitetsbehandling,
-    eller du kan blive gravid og bruger ikke prævention.
--   Du har aktuel tvangsoverspisning (Binge Eating Disorder) eller den
-    forsøgsansvarlige læge har mistanke herom.
+-   Du er gravid, planlægger graviditet eller fertilitetsbehandling.
+-   Du har aktuel tvangsoverspisning (Binge Eating Disorder).
 -   Du deltager i eller planlægger at deltage i et andet klinisk forsøg,
-    for eksempel et forsøg med livsstilsændringer eller medicin. Der kan
-    også være andre helbredsmæssige forhold, der har betydning for, om
-    du kan deltage. Den endelige vurdering foretages af projektets
-    medarbejdere.
+    for eksempel et forsøg med livsstilsændringer eller medicin.
+-   Der kan også være andre helbredsmæssige forhold, der har betydning
+    for, om du kan deltage. Den endelige vurdering foretages af
+    projektets medarbejdere.
+
+## Fordele ved at deltage i projektet
+
+**Fordele for alle deltagere**
+
+-   Du vil have adgang til et team af læger, diætister, forskere og
+    andet sundhedsfagligt personale, som følger dig tæt gennem hele
+    projektet.
+-   Du får fulgt din udvikling gennem planlagte undersøgelser og
+    målinger i løbet af de to år.
+-   Du bidrager til ny viden om kostens og fysisk aktivitets betydning
+    for muligheden for at opnå remission hos personer med type
+    2-diabetes.
+-   Du bidrager til forskning, der kan føre til bedre
+    behandlingsmuligheder og støtte til mennesker med type 2-diabetes.
+-   Du får ved projektets afslutning mulighed for at få oplyst dine
+    helbredsoplysninger og resultater fra scanninger og prøver.
+
+**Hvis du bliver fordelt til en kostgruppe**
+
+-   Du får 12 ugers gratis meget lavkalorie diæt.
+-   Du får gratis måltidskasser med råvarer og opskrifter til 1–2
+    måltider dagligt i seks uger.
+-   Du får et individuelt tilpasset kostforløb med støtte og vejledning
+    fra projektets diætister.
+
+**Hvis du bliver fordelt til en træningsgruppe**
+
+-   Du får gratis medlemskab til fitnesscenter i 92 uger.
+-   Du får mulighed for at deltage i superviseret træning med
+    instruktører og andre deltagere i projektet.
+-   Du får udleveret et smartur, som blandt andet kan registrere din
+    puls og træning.
+
+**Hvis du bliver fordelt til kontrolgruppen**
+
+-   Du fortsætter din sædvanlige behandling hos egen læge og skal ikke
+    stoppe din diabetesmedicin som led i projektet.
+-   Du deltager i planlagte undersøgelser på studiecentret, som bidrager
+    til vigtig forskning i behandlingen af type 2-diabetes.
+-   Når du har gennemført de to år i projektet, får du tilbud om et
+    gratis tre måneders digitalt livsstilsforløb hos Diætisthuset med
+    individuel vejledning fra en autoriseret diætist og løbende
+    opfølgning.
+
+## Tilmelding
+
+Er du interesseret i at deltage i ON LiMiT, og opfylder du de
+overordnede kriterier for deltagelse? Så kan du udfylde vores
+tilmeldingsformular.
+
+Vil du gerne have et mere detaljeret indblik i, hvad det indebærer at
+deltage i ON LiMiT? I vores deltagerinformation kan du læse mere om
+projektets forløb, undersøgelser og de praktiske forhold ved deltagelse.
+
+-   [**Deltagerinformation**](/includes/deltager-information.pdf)
+
+## Sådan foregår tilmelding
+
+**1. Udfyld tilmeldingsformularen**
+
+Klik på knappen nedenfor, og udfyld formularen med dine oplysninger. Når
+du har indsendt formularen, får du en bekræftelse på skærmen samt et
+link, hvor du kan booke en tid til en telefonisk samtale.
+
+[Klik her for
+tilmelding.](https://redcap.au.dk/surveys/?s=L8TXWLM8C99NLF9P)
+
+**2. Book en telefonisk forsamtale**
+
+Via linket kan du selv vælge et tidspunkt, der passer ind i din
+kalender, til en telefonisk samtale på ca. 30 minutter med en
+medarbejder fra projektet. Under samtalen får du mulighed for at høre
+mere om ON LiMiT, stille spørgsmål og tale med os om, hvorvidt du
+umiddelbart opfylder kriterierne for at kunne deltage i projektet.
+
+**3. Tag stilling til, om du ønsker at deltage**
+
+Efter forsamtalen og den videre information om projektet kan du i ro og
+mag overveje, om du ønsker at deltage. Det er helt frivilligt at
+deltage, og du giver først dit samtykke senere i forløbet, når du har
+modtaget grundig information om projektet og haft mulighed for at stille
+spørgsmål. Du kan til enhver tid vælge ikke at deltage eller trække dit
+samtykke tilbage.
 
 ## Hvad indebærer deltagelse?
 
@@ -100,7 +180,7 @@ planlagte besøg.
 Hvis du ønsker at læse yderligere om hvert enkelt besøg, kan du finde
 mere information i den fulde deltagerinformation.
 
--   [**Deltagerinformation**](/participants/info/deltagerinformation_onlimit_pilot_ver5_Feb_2026.pdf)
+-   [**Deltagerinformation**](/includes/deltager-information.pdf)
 
 ## Mulighed for ekstra undersøgelse med måltidstest (MMTT)
 
@@ -141,87 +221,6 @@ Du registrerer dine målinger via studieappen, hvor du også kan følge med
 i dine opgaver. Det er kun projektteamet, der har adgang til dine
 resultater. Vi følger løbende dine målinger og kontakter dig, hvis
 resultaterne kræver opfølgning eller handling.
-
-## Fordele ved at deltage i projektet
-
-Fordele for alle deltagere
-
--   Du vil have adgang til et team af læger, diætister, forskere og
-    andet sundhedsfagligt personale, som følger dig tæt gennem hele
-    projektet.
--   Du får fulgt din udvikling gennem planlagte undersøgelser og
-    målinger i løbet af de to år.
--   Du bidrager til ny viden om kostens og fysisk aktivitets betydning
-    for muligheden for at opnå remission hos personer med type
-    2-diabetes.
--   Du bidrager til forskning, der kan føre til bedre
-    behandlingsmuligheder og støtte til mennesker med type 2-diabetes.
--   Du får ved projektets afslutning mulighed for at få oplyst dine
-    helbredsoplysninger og resultater fra scanninger og prøver.
-
-Hvis du bliver fordelt til en kostgruppe
-
--   Du får 12 ugers gratis meget lavkalorie diæt.
--   Du får gratis måltidskasser med råvarer og opskrifter til 1–2
-    måltider dagligt i seks uger.
--   Du får et individuelt tilpasset kostforløb med støtte og vejledning
-    fra projektets diætister.
-
-Hvis du bliver fordelt til en træningsgruppe
-
--   Du får gratis medlemskab til fitnesscenter i 92 uger.
--   Du får mulighed for at deltage i superviseret træning med
-    instruktører og andre deltagere i projektet.
--   Du får udleveret et smartur, som blandt andet kan registrere din
-    puls og træning.
-
-Hvis du bliver fordelt til kontrolgruppen
-
--   Du fortsætter din sædvanlige behandling hos egen læge og skal ikke
-    stoppe din diabetesmedicin som led i projektet.
--   Du deltager i planlagte undersøgelser på studiecentret, som bidrager
-    til vigtig forskning i behandlingen af type 2-diabetes.
--   Når du har gennemført de to år i projektet, får du tilbud om et
-    gratis tre måneders digitalt livsstilsforløb hos Diætisthuset med
-    individuel vejledning fra en autoriseret diætist og løbende
-    opfølgning.
-
-## Tilmelding
-
-Er du interesseret i at deltage i ON LiMiT, og opfylder du de
-overordnede kriterier for deltagelse? Så kan du udfylde vores
-tilmeldingsformular.
-
-Vil du gerne have et mere detaljeret indblik i, hvad det indebærer at
-deltage i ON LiMiT? I vores deltagerinformation kan du læse mere om
-projektets forløb, undersøgelser og de praktiske forhold ved deltagelse.
-
--   [**Deltagerinformation**](/participants/info/deltagerinformation_onlimit_pilot_ver5_Feb_2026.pdf)
-
-## Sådan foregår tilmelding
-
-1.  Udfyld tilmeldingsformularen
-
-Klik på knappen nedenfor, og udfyld formularen med dine oplysninger. Når
-du har indsendt formularen, får du en bekræftelse på skærmen samt et
-link, hvor du kan booke en tid til en telefonisk samtale.
-
-2.  Book en telefonisk forsamtale
-
-Via linket kan du selv vælge et tidspunkt, der passer ind i din
-kalender, til en telefonisk samtale på ca. 30 minutter med en
-medarbejder fra projektet. Under samtalen får du mulighed for at høre
-mere om ON LiMiT, stille spørgsmål og tale med os om, hvorvidt du
-umiddelbart opfylder kriterierne for at kunne deltage i projektet.
-
-3.  Tag stilling til, om du ønsker at deltage
-
-Efter forsamtalen og den videre information om projektet kan du i ro og
-mag overveje, om du ønsker at deltage. Det er helt frivilligt at
-deltage, og du giver først dit samtykke senere i forløbet, når du har
-modtaget grundig information om projektet og haft mulighed for at stille
-spørgsmål. Du kan til enhver tid vælge ikke at deltage eller trække dit
-samtykke tilbage. Klik her for tilmelding.
 
 ## Har du spørgsmål?
 
