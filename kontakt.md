@@ -2,7 +2,7 @@
 title: "Kontakt"
 listing:
   sort-ui: false
-  contents: about
+  contents: kontakt
   type: grid
   sort: 
     - "order"
