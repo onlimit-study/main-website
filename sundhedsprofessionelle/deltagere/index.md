@@ -17,4 +17,4 @@ Tilmelding for deltagere foregår via dette
 [link](https://redcap.au.dk/surveys/?s=L8TXWLM8C99NLF9P)
 
 Du kan finde materialer, som kan deles i vores
-[materialebank](www.onlimit.org/sundhedsprofessionelle/materialebank).
+[materialebank](/sundhedsprofessionelle/materialebank/index.md).

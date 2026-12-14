@@ -45,7 +45,7 @@ træning ved høj intensitet har for muligheden for at fastholde remission
 over længere tid. Det er blandt andet dette, ON LiMiT skal bidrage med
 ny viden om.
 
-Læs mere om remission [her](www.onlimit.org/deltager/remission).
+Læs mere om remission [her](/deltager/remission/index.md).
 
 ## Hvad går ON LiMiT ud på?
 
@@ -67,7 +67,7 @@ Deltagerne skal i det 12-ugers vægttabsforløb ved hjælp af en meget
 kalorielet diæt (800 kcal/dag) indtage 6 måltidserstatninger dagligt.
 Derudover kan kosten suppleres med op til 300 g grøntsager om dagen.
 
-Læs mere om måltidserstatning [her](www.onlimit.org/deltager/vlcd).
+Læs mere om måltidserstatning [her](/deltager/vlcd/index.md).
 
 Målet med det 12-ugers vægttabsforløb er at forsøge at opnå et vægttab
 på omkring 10 % af kropsvægten. Herefter begynder deltagerne at spise

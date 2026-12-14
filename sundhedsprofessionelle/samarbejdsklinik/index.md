@@ -12,7 +12,7 @@ Som samarbejdsklinik kan du:
 1.  **Dele information om ON LiMiT:** Videredele informationsmateriale
     til relevante patienter f.eks. via et postkort, plakat eller på
     infoskærm. Find materialer
-    [her](www.onlimit.org/sundhedsprofessionelle/materialebank)
+    [her](/sundhedsprofessionelle/materialebank/index.md)
 2.  **Bliv rekrutteringssamarbejdsklinik:** Hjælpe med systematisk
     rekruttering af deltagere.
 

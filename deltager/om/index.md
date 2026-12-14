@@ -23,7 +23,7 @@ måneder, uden at du tager blodsukkersænkende medicin.
 Remission betyder ikke nødvendigvis, at din diabetes er helbredt, men er
 en tilstand, hvor sygdommen er velkontrolleret uden brug af medicin.
 
-Læs mere om remission [her](www.onlimit.org/deltager/remission)
+Læs mere om remission [her](/deltager/remission/index.md)
 :::
 
 Vi ved fra tidligere videnskabelige undersøgelser, at særligt vægttab og
@@ -77,7 +77,7 @@ forskellige varianter, herunder kolde shakes, desserter, supper, grød,
 omelet og andre varme retter. Dette giver mulighed for variation i løbet
 af dagen.
 
-Læs mere om lavkalorie diæt [her](www.onlimit.org/deltager/vlcd)
+Læs mere om lavkalorie diæt [her](/deltager/vlcd/index.md)
 :::
 
 I denne periode deltager du i otte gruppemøder med en diætist. Her får

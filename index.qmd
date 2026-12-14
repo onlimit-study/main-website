@@ -8,13 +8,13 @@ about:
     image-shape: rounded
     links:
       - text: "For deltagere"
-        href: "https://onlimit.org/deltager.html"
+        href: deltager.md
       - text: "For sundhedsprofessionelle"
-        href: "https://onlimit.org/sundhedsprofessionelle.html"
+        href: sundhedsprofessionelle.md
       - text: "Kontakt"
-        href: "https://onlimit.org/kontakt.html"
+        href: kontakt.md
       - text: "About ON LiMiT"
-        href: "https://onlimit.org/about.html"
+        href: about.md
 ---
 
 ## Bliv medicin-fri med kost og motion
@@ -22,11 +22,11 @@ about:
 ON LiMiT er verdens største forskningsprojekt, der undersøger, hvordan
 kost og motion bedst kan fastholde remission af type 2-diabetes.
 
-Se om du kan deltage [her](www.onlimit.org/deltager/tilmelding)
+Se om du kan deltage [her](/deltager/tilmelding/index.md)
 
-Læs om forløbet [her](www.onlimit.org/deltager/om)
+Læs om forløbet [her](/deltager/om/index.md)
 
-Kontakt os [her](www.onlimit.org/kontakt/deltager)
+Kontakt os [her](/kontakt/deltager/index.md)
 
 ![](/images/participants-bike.png)
 

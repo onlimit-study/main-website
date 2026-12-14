@@ -13,5 +13,5 @@ Olesen på:
 -   ☎️ 2370 4053 (Hverdage kl. 11-14)
 
 Du kan også læse mere om projektet
-[her](www.onlimit.org/sundhedsprofessionelle)
+[her](/sundhedsprofessionelle.md)
 
