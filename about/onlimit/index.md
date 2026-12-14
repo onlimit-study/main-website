@@ -47,7 +47,7 @@ randomly allocated to one of four groups:
 -   A moderate carbohydrate diet combined with exercise
 -   A moderate carbohydrate diet without exercise
 
-Participants’ outcomes will be compared with participants following
+Participants' outcomes will be compared with participants following
 standard treatment and who have not undergone a weight loss program.
 
 ![Study design.](/images/study-design.png)
