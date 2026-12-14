@@ -10,7 +10,7 @@ de seneste 6 år og som ønsker at blive medicin-fri med kost og motion.
 Her kan du se, om du opfylder kriterierne for at deltage, og læse mere
 om, hvad din deltagelse indebærer.
 
-## Hvem kan deltage
+## Hvem kan deltage?
 
 For at kunne deltage skal du opfylde alle følgende kriterier:
 
@@ -47,7 +47,7 @@ dig:
     for, om du kan deltage. Den endelige vurdering foretages af
     projektets medarbejdere.
 
-## Fordele ved at deltage i projektet
+## Fordele ved at deltage i ON LiMiT
 
 **Fordele for alle deltagere**
 
@@ -216,9 +216,9 @@ i dine opgaver. Det er kun projektteamet, der har adgang til dine
 resultater. Vi følger løbende dine målinger og kontakter dig, hvis
 resultaterne kræver opfølgning eller handling.
 
-## Vil gerne vide mere?
+## Vil du gerne vide mere?
 
-Vil du gerne have et mere detaljeret indblik i, hvad det indebærer at
+Hvis du gerne vil have et mere detaljeret indblik i, hvad det indebærer at
 deltage i ON LiMiT? I vores deltagerinformation kan du læse mere om
 projektets forløb, undersøgelser og de praktiske forhold ved deltagelse.
 
