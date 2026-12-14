@@ -1,6 +1,8 @@
 ---
 title: "About ON LiMiT"
 description: What is ON LiMiT?
+aliases:
+  - /eng-about/project/index.html
 ---
 
 ## What is ON LiMiT?

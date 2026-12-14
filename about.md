@@ -10,6 +10,8 @@ listing:
   fields: 
     - "title"
     - "description"
+aliases:
+  - /eng-about.html
 ---
 
 This is for internationals interested in knowing more about the ON LiMiT

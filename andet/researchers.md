@@ -3,6 +3,8 @@ title: "Information til forskere"
 description: |
   Hvis du er forsker og gerne vil vide mere om projektet
 title-block-banner: false
+aliases:
+  - /researchers.html
 ---
 
 ## Om samarbejdet

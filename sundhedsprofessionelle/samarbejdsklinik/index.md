@@ -1,6 +1,9 @@
 ---
 title: "Bliv samarbejdsklinik"
 description: For dig der er praktiserende læge
+aliases:
+  - /practitioners/signup/index.html
+  - /practitioners/active/index.html
 ---
 
 Praktiserende læger med patienter i rimelig transportafstand til ON

@@ -2,6 +2,8 @@
 title: "Tilmelding"
 description: |
   For dig der gerne vil tilmelde dig
+aliases:
+  - /participants/signup/index.html
 ---
 
 Er du interesseret i at deltage i ON LiMiT, og opfylder du de

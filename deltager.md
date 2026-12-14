@@ -10,6 +10,8 @@ listing:
   fields: 
     - "title"
     - "description"
+aliases:
+  - /participants.html
 ---
 
 Velkommen til ON LiMiT. På denne side kan du finde mere information om

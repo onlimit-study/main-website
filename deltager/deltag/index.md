@@ -2,6 +2,8 @@
 title: "Kan jeg deltage?"
 description: |
   Se om du kan deltage, og hvad deltagelse indebærer
+aliases:
+  - /participants/info/index.html
 ---
 
 ON LiMiT er for dig, der har fået konstateret type 2-diabetes inden for
