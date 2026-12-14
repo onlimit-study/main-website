@@ -219,8 +219,9 @@ resultaterne kræver opfølgning eller handling.
 ## Vil du gerne vide mere?
 
 Hvis du gerne vil have et mere detaljeret indblik i, hvad det indebærer at
-deltage i ON LiMiT? I vores deltagerinformation kan du læse mere om
-projektets forløb, undersøgelser og de praktiske forhold ved deltagelse.
+deltage i ON LiMiT kan du læse mere om
+projektets forløb, undersøgelser og de praktiske forhold ved deltagelse i 
+vores deltagerinformation.
 
 -   [**Deltagerinformation**](/includes/deltager-information.pdf)
 
