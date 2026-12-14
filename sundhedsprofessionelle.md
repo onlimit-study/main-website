@@ -2,7 +2,7 @@
 title: "For sundhedsprofessionelle"
 listing:
   sort-ui: false
-  contents: sundhedsprofessionelle
+  contents: "/sundhedsprofessionelle/*/index.md"
   type: grid
   sort: 
     - "order"

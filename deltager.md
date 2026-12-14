@@ -2,7 +2,7 @@
 title: "For deltagere"
 listing:
   sort-ui: false
-  contents: deltager
+  contents: "/deltager/*/index.md"
   type: grid
   sort: 
     - "order"
