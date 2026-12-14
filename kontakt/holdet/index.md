@@ -1,6 +1,6 @@
 ---
 title: "Om holdet bag ON LiMiT"
-description: Hvem står bag ON LiMiT
+description: Hvem står bag projektet?
 ---
 
 ON LiMiT (Optimal Non-pharmacological LifeStyle Modifications in people
