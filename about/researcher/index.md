@@ -3,13 +3,13 @@ title: "For other researchers"
 description: If you are a researcher and would like to learn more about the project.
 ---
 
-## About the Collaboration
+## About the collaboration
 
 ON LiMiT is a national scientific collaboration between researchers from
 Steno Diabetes Center Aarhus, Copenhagen, and Odense, the University of
 Copenhagen, and Bispebjerg Hospital.
 
-## Access to Data
+## Access to data
 
 During the trial, samples will be collected and stored in a biobank.
 This will enable later biochemical, proteomic, genomic, and metabolic

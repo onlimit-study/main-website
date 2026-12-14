@@ -1,6 +1,6 @@
 ---
 title: "About ON LiMiT"
-description: What is ON LiMiT
+description: What is ON LiMiT?
 ---
 
 ## What is ON LiMiT?

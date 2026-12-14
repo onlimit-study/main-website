@@ -17,7 +17,7 @@ about:
         href: "https://onlimit.org/about.html"
 ---
 
-# Bliv medicin-fri med kost og motion
+## Bliv medicin-fri med kost og motion
 
 ON LiMiT er verdens største forskningsprojekt, der undersøger, hvordan
 kost og motion bedst kan fastholde remission af type 2-diabetes.

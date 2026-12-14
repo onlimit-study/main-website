@@ -15,7 +15,7 @@ vedligeholde remission af type 2-diabetes ved hjælp af et vægttab og
 livsstilsændringer. Projektet løber fra 2025 til 2031 og involverer
 omkring 1.500 deltagere med type 2-diabetes.
 
-## Hvorfor ON LiMiT
+## Hvorfor ON LiMiT?
 
 Den stigende forekomst af type 2-diabetes lægger pres på
 sundhedssystemet og kan påvirke patienternes livskvalitet. I følge

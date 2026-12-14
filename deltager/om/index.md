@@ -56,7 +56,7 @@ grupper:
 Hvis du kommer i én af de fire interventionsgrupper (gruppe 1-4), består
 dit forløb af tre faser:
 
-### Fase 1 - vægttab (12 uger)
+### Fase 1 - Vægttab (12 uger)
 
 I de første 12 uger følger du en lavkalorie diæt med
 måltidserstatninger. Du skal indtage seks måltidserstatninger og kan
@@ -99,7 +99,7 @@ Genoptagelse af medicin får ikke betydning for din videre deltagelse i
 projektet.
 :::
 
-### Fase 2 - opstart på diæt og eventuel motion (6 uger)
+### Fase 2 - Opstart på diæt og eventuel motion (6 uger)
 
 Du begynder gradvist at spise almindelig mad igen og bliver introduceret
 til den kosttype, du er blevet tildelt ved lodtrækning: enten en kost

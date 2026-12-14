@@ -45,7 +45,7 @@ Samlet set viser forskningen, at et stort vægttab – især når det sker
 tidligt i sygdomsforløbet og kombineres med struktureret støtte –
 markant øger chancen for remission.
 
-## Betydningen af kosten sammensætning
+## Betydningen af kostens sammensætning
 
 Ud over kalorieindtag kan kostens makronæringsstofsammensætning have
 betydning. Der er fortsat debat om, hvorvidt en kost med lavt indhold af

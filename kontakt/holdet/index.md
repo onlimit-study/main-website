@@ -3,8 +3,6 @@ title: "Om holdet bag ON LiMiT"
 description: Hvem står bag ON LiMiT
 ---
 
-# Hvem står bag ON LiMiT
-
 ON LiMiT (Optimal Non-pharmacological LifeStyle Modifications in people
 with Type 2 diabetes), er et samarbejde mellem 6 partnere:
 
@@ -17,9 +15,9 @@ with Type 2 diabetes), er et samarbejde mellem 6 partnere:
 -   Novo Nordisk Foundation Center for Basic Metabolic Research ved
     Københavns Universitet universitet og Bispebjerg hospital
 
-# Forskerne i projektet
+## Forskerne i projektet
 
-## Steno Diabetes Center Aarhus
+### Steno Diabetes Center Aarhus
 
 **Principal investigator**\
 ![Søren Gregersen](/images/Soeren.JPG){.profile-picture}
@@ -50,7 +48,7 @@ Arbejdspakkeleder. Professor.
 
 Arbejdspakkeleder. Seniorforsker.
 
-## Steno Diabetes Center Copenhagen
+### Steno Diabetes Center Copenhagen
 
 **Work package leader**\
 ![Jonas Salling](/images/Jonas.JPG){.profile-picture}
@@ -74,7 +72,7 @@ bedre helbred og højere livskvalitet. Hun arbejder blandt andet med
 kostinterventioner, patientuddannelse og digitale løsninger, der kan
 gøre det lettere at ændre kostvaner og leve godt med diabetes.
 
-## Steno Diabetes Center Odense
+### Steno Diabetes Center Odense
 
 **Site leader**\
 ![Kurt Højlund](/images/Kurt.JPG){.profile-picture}
@@ -91,14 +89,14 @@ insulinresistens, beta-celle dysfunktion og fedtvævsdysfunktion ved type
 forskellige former for vægttab, fysisk aktivitet og kostintervention
 påvirker disse mekanismer.
 
-## Bispebjerg Hospital
+### Bispebjerg Hospital
 
 **Work package leader**\
 ![Steen B. Haugaard](/images/Steen.JPG){.profile-picture}
 
 Arbejdspakkeleder og professor.
 
-## Institut for Idræt og Ernæring
+### Institut for Idræt og Ernæring
 
 **Site leader**\
 ![Faidon Magkos](/images/Faidon.JPG){.profile-picture}
@@ -116,7 +114,7 @@ udbedres gennem vægttab. I ON LiMiT-projektet er Faidon "site leader"
 hos NEXS, hvor cirka 300 deltagere vil blive undersøgt via detaljerede
 målinger af kropssammensætning og metabolisk funktion.
 
-## Novo Nordisk Foundation Center for Basic Metabolic Research
+### Novo Nordisk Foundation Center for Basic Metabolic Research
 
 **Work package leader**\
 ![Torben Hansen](/images/Torben.JPG){.profile-picture}

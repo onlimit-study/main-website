@@ -1,6 +1,6 @@
 ---
 title: "For sundhedsprofessionelle"
-description: Hvad er ON LiMiT og baggrund for projektet 
+description: Vil du gerne medvirke eller vide mere? 
 ---
 
 ## Generelle forespørgsler

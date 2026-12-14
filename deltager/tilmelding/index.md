@@ -4,8 +4,6 @@ description: |
   For dig der gerne vil tilmelde dig
 ---
 
-## Tilmelding
-
 Er du interesseret i at deltage i ON LiMiT, og opfylder du de
 overordnede kriterier for deltagelse? Så kan du udfylde vores
 tilmeldingsformular.
@@ -38,7 +36,7 @@ modtaget grundig information om projektet og haft mulighed for at stille
 spørgsmål. Du kan til enhver tid vælge ikke at deltage eller trække dit
 samtykke tilbage.
 
-## Vil du vide mere?
+## Vil du gerne vide mere?
 
 Vil du gerne have et mere detaljeret indblik i, hvad det indebærer at
 deltage i ON LiMiT? I vores deltagerinformation kan du læse mere om
