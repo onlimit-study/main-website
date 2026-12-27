@@ -13,14 +13,14 @@ website:
   navbar:
     pinned: true
     left:
-        - text: "Om ON LiMiT"
-          href: about.md
-        - text: "For praktiserende læger"
-          href: practitioners.md
         - text: "For deltagere"
           href: participants.md
+        - text: "For praktiserende læger"
+          href: practitioners.md
         - text: "For forskere"
           href: researchers.md
+        - text: "Om ON LiMiT"
+          href: about.md
         - text: "About ON LiMiT"
           href: eng-about.md
     tools:
