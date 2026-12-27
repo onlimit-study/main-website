@@ -19,9 +19,9 @@ website:
           href: practitioners.md
         - text: "For forskere"
           href: researchers.md
-        - text: "Om ON LiMiT"
+        - text: "Om projektet"
           href: about.md
-        - text: "About ON LiMiT"
+        - text: "About the project"
           href: eng-about.md
     tools:
       -  icon: github
