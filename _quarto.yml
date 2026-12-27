@@ -13,16 +13,14 @@ website:
   navbar:
     pinned: true
     left:
-      - text: "Menu"
-        menu:
-          - text: "For deltagere"
-            href: deltager.md
-          - text: "For sundhedsprofessionelle"
-            href: sundhedsprofessionelle.md
-          - text: "Kontakt"
-            href: kontakt.md
-          - text: "About ON LiMiT"
-            href: about.md
+        - text: "For deltagere"
+          href: deltager.md
+        - text: "For sundhedsprofessionelle"
+          href: sundhedsprofessionelle.md
+        - text: "Kontakt"
+          href: kontakt.md
+        - text: "About ON LiMiT"
+          href: about.md
     tools:
       -  icon: github
          href: "https://github.com/onlimit-study/main-website"
