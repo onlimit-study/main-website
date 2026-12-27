@@ -14,15 +14,13 @@ website:
     pinned: true
     left:
         - text: "For deltagere"
-          href: participants.md
-        - text: "For praktiserende læger"
-          href: practitioners.md
-        - text: "For forskere"
-          href: researchers.md
-        - text: "Om projektet"
+          href: deltager.md
+        - text: "For sundhedsprofessionelle"
+          href: sundhedsprofessionelle.md
+        - text: "Kontakt"
+          href: kontakt.md
+        - text: "About ON LiMiT"
           href: about.md
-        - text: "About the project"
-          href: eng-about.md
     tools:
       -  icon: github
          href: "https://github.com/onlimit-study/main-website"
