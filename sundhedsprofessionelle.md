@@ -4,16 +4,16 @@ listing:
   sort-ui: false
   contents: "/sundhedsprofessionelle/*/index.md"
   type: grid
-  sort: 
+  sort:
     - "order"
     - "title"
-  fields: 
+  fields:
     - "title"
     - "description"
 aliases:
   - /practitioners.html
 ---
 
-Velkommen til ON LiMiT. På denne side kan du finde mere information om
-hvad du skal gøre for at **tilmelde** din klinik og finde relevante
-dokumenter samt **vejledning** til hvad du skal gøre når du er med.
+Velkommen til ON LiMiT. På denne side kan du finde mere information om hvad du
+skal gøre for at **tilmelde** din klinik og finde relevante dokumenter samt
+**vejledning** til hvad du skal gøre når du er med.

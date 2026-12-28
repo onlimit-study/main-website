@@ -4,16 +4,16 @@ listing:
   sort-ui: false
   contents: "/deltager/*/index.md"
   type: grid
-  sort: 
+  sort:
     - "order"
     - "title"
-  fields: 
+  fields:
     - "title"
     - "description"
 aliases:
   - /participants.html
 ---
 
-Velkommen til ON LiMiT. På denne side kan du finde mere information om
-hvad du skal gøre for at **tilmelde** dig og finde **information** om
-din deltagelse i studiet.
+Velkommen til ON LiMiT. På denne side kan du finde mere information om hvad du
+skal gøre for at **tilmelde** dig og finde **information** om din deltagelse i
+studiet.

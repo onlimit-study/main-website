@@ -4,10 +4,10 @@ listing:
   sort-ui: false
   contents: kontakt
   type: grid
-  sort: 
+  sort:
     - "order"
     - "title"
-  fields: 
+  fields:
     - "title"
     - "description"
 ---
