@@ -65,3 +65,39 @@ fysiske undersøgelser og tests
 [Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary} 
 :::
 
+## Mød to af vores deltagere {.border-bottom-0}
+
+Hør to deltagere fortælle om deres oplevelser med at være med i ON LiMiT.
+
+<!--
+- class="video-portrait": sizes and centres the portrait video, see custom-styles.scss
+- src: link to the video player on Region Midtjylland's 23video site
+- title: describes the iframe's content to screen readers
+- allowfullscreen: lets the video be opened in full screen
+- loading="lazy": waits to load the video until the user scrolls near it
+-->
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+
+
+
+<iframe 
+  class="video-portrait"
+  src="https://region-midtjylland.23video.com/v.ihtml/player.html?token=d924670547bfd09b705beff63e8233b2&source=embed&photo%5fid=134794312" 
+  title="Deltagerinterview 1"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+:::
+
+::: {.g-col-12 .g-col-md-6}
+<iframe 
+  class="video-portrait"
+  src="https://region-midtjylland.23video.com/v.ihtml/player.html?token=a8de1f7b60464569201d45d3111691d8&source=embed&photo%5fid=134794313"
+  title="Deltagerinterview 2"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+:::
+:::
