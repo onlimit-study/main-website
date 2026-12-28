@@ -11,7 +11,7 @@ format:
 website:
   title: "ON LiMiT"
   site-url: "https://onlimit.org/"
-  repo-url: "https://github.com/on-limit-study/main-website"
+  repo-url: "https://github.com/onlimit-study/main-website"
   navbar:
     pinned: true
     left:
