@@ -1,12 +1,18 @@
 meta:
   name:
-    full: ON-LiMiT Study
-    short: ON-LiMiT
+    full: ON LiMiT Study
+    short: ON LiMiT
   link:
-    github: https://onlimit.org
+    home: https://onlimit.org
+    github: https://github.com/onlimit-study
 
 color:
-  primary: "#003878"
+  palette:
+    dark-blue: "#003878"
+    medium-blue: "#0066CC"
+    light-blue: "#E4F2FC"
+  foreground: dark-blue # Main text colour.
+  primary: medium-blue # Mainly used for links.
 
 typography:
   fonts:
@@ -32,14 +38,9 @@ defaults:
         text-align: center;
       }
 
-      // Only brand is white in navbar
-      .navbar-brand {
-        color: #ffffff;
-      }
-
-      // Set top border of navbar
-      .nav-footer {
-        border-top: 1px solid #dee2e6; // same as Bootstrap's default border color
+      // Make the navbar logo larger (Quarto's default is 24px)
+      .navbar-logo {
+        max-height: 40px;
       }
 
       // Make the center footer larger.
@@ -51,4 +52,46 @@ defaults:
       // Prevent imgs from touching when they wrap on small screens
       .nav-footer-center img {
         margin: 5px;
+      }
+
+      // Make figure captions grey (Quarto's default is a lighter shade of the foreground colour, i.e., bright blue, without this rule).
+      figcaption {
+        color: $gray-600;
+      }
+
+      .btn {
+        font-size: 1rem;
+        font-weight: bold;
+        padding: 0.625rem 1.25rem;
+        margin: 0.5rem 0.25rem;
+        border-radius: 30px;
+      }
+
+      // Select elements with both the class btn and btn-primary.
+      // Needed to be extra specific to not be overwritten inside a title block banner.
+      .btn.btn-primary {
+        color: white;
+        background-color: $brand-dark-blue;
+        border: 1px solid $brand-dark-blue;
+      }
+
+      .btn.btn-secondary {
+        color: $brand-dark-blue;
+        background-color: $brand-light-blue;
+        border: 1px solid $brand-dark-blue;
+      }
+
+      .btn.btn-primary:hover,
+      .btn.btn-secondary:hover {
+        color: white;
+        background-color: $brand-medium-blue;
+        border: 1px solid $brand-medium-blue;
+      }
+
+      // Change colour when "active"/clicked on.
+      .btn.btn-primary:active,
+      .btn.btn-secondary:active {
+        color: white;
+        background-color: $brand-dark-blue;
+        border: 1px solid $brand-dark-blue;
       }
