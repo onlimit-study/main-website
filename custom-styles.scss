@@ -1,0 +1,31 @@
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+
+// Title banner: light blue background with dark blue text.
+// Added here instead of in `index.qmd` to be able to use the brand colour instead of HEX.
+.quarto-title-banner {
+  background: $brand-light-blue;
+}
+
+// Change card background colour to blue.
+.card {
+  background-color: $brand-light-blue;
+  border: none;
+  border-radius: 12px;
+}
+
+// Close the gap between the title banner and the page content.
+#quarto-document-content.quarto-banner-title-block {
+  margin-top: -2rem;
+  padding-top: 0;
+}
+
+// Portrait (9:16) video, centred in its column.
+.video-portrait {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  aspect-ratio: 9 / 16;
+}
