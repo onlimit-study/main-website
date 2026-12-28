@@ -27,7 +27,7 @@ website:
       -  icon: github
          href: "https://github.com/onlimit-study/main-website"
   page-footer:
-    center: "![](/_extensions/onlimit-study/onlimit-theme/images/sdca.svg){height='40px'} ![](/_extensions/onlimit-study/onlimit-theme/images/au.svg){height='40px'} ![](/_extensions/onlimit-study/onlimit-theme/images/sdcc.svg){height='40px'} ![](/_extensions/onlimit-study/onlimit-theme/images/sdco.svg){height='40px'} ![](/_extensions/onlimit-study/onlimit-theme/images/ku.svg){height='40px'} ![](/_extensions/onlimit-study/onlimit-theme/images/bispebjerg.svg){height='40px'}"
+    center: "![](/_extensions/onlimit-study/onlimit-theme/images/onlimit.png){height='50px' fig-alt='ONLIMIT logo'}\n\nEt forskningsprojekt i samarbejde med:\n\n![](/_extensions/onlimit-study/onlimit-theme/images/sdca.svg){height='40px' fig-alt='Steno Diabetes Center Aarhus logo'} ![](/_extensions/onlimit-study/onlimit-theme/images/au.svg){height='40px' fig-alt='Aarhus Universitet logo'} ![](/_extensions/onlimit-study/onlimit-theme/images/sdcc.svg){height='40px' fig-alt='Steno Diabetes Center Copenhagen logo'} ![](/_extensions/onlimit-study/onlimit-theme/images/sdco.svg){height='40px' fig-alt='Steno Diabetes Center Odense logo'} ![](/_extensions/onlimit-study/onlimit-theme/images/ku.svg){height='40px' fig-alt='Københavns Universitet logo'} ![](/_extensions/onlimit-study/onlimit-theme/images/bispebjerg.svg){height='40px' fig-alt='Bispebjerg Hospital logo'}"
 
 editor:
   markdown:
