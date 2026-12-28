@@ -1,7 +1,6 @@
 ---
 title: "Om ON LiMiT"
 description: Hvad er ON LiMiT og baggrund for projektet
-css: /style.scss
 aliases:
   - /about/project/index.html
 ---

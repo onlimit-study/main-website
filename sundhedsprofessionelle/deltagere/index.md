@@ -1,7 +1,6 @@
 ---
 title: "Hjælp os med at finde deltagere"
 description: For alle sundhedsprofessionelle
-css: /style.scss
 ---
 
 Sammen kan vi nå ud til flere potentielle deltagere. Som

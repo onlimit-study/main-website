@@ -1,7 +1,6 @@
 ---
 title: "Materialebank"
 description: For dig, der vil hjælpe med rekruttering ved at dele information om ON LiMiT
-css: /style.scss
 ---
 
 ## Introduktion til ON LiMiT, flyers og plakater
