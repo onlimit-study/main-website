@@ -1,6 +1,8 @@
 project:
   type: onlimit-theme
 
+lang: da
+
 format:
   onlimit-theme-html:
     theme:
