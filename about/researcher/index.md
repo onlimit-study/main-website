@@ -3,6 +3,7 @@ title: "For other researchers"
 description: If you are a researcher and would like to learn more about the project.
 aliases:
   - /eng-about/researcher/index.html
+lang: en
 ---
 
 ## About the collaboration

@@ -3,6 +3,7 @@ title: "About ON LiMiT"
 description: What is ON LiMiT?
 aliases:
   - /eng-about/project/index.html
+lang: en
 ---
 
 ## What is ON LiMiT?
