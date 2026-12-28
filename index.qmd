@@ -1,38 +1,17 @@
 ---
 title: "Remission af type 2 diabetes med kost og motion"
-image: images/study-logo-svg.svg
-title-block-banner: false
-about:
-    template: jolla
-    image-width: 35em
-    image-shape: rounded
-    links:
-      - text: "For deltagere"
-        href: deltager.md
-      - text: "For sundhedsprofessionelle"
-        href: sundhedsprofessionelle.md
-      - text: "Kontakt"
-        href: kontakt.md
-      - text: "About ON LiMiT"
-        href: about.md
----
-
-## Bliv medicin-fri med kost og motion
-
-ON LiMiT er verdens største forskningsprojekt, der undersøger, hvordan
-kost og motion bedst kan fastholde remission af type 2-diabetes.
-
-Se om du kan deltage [her](/deltager/tilmelding/index.md)
-
-Læs om forløbet [her](/deltager/om/index.md)
-
-Kontakt os [her](/kontakt/deltager/index.md)
-
+subtitle: "Bliv medicin-fri med kost og motion"
+description: |
+  ON LiMiT er verdens største forskningsprojekt, der undersøger, hvordan kost og motion bedst kan fastholde remission af type 2-diabetes.
+  
+  [Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary} [Læs om forløbet](/deltager/om/index.md){.btn .btn-secondary} [Kontakt os](/kontakt/deltager/index.md){.btn .btn-secondary}
+title-block-banner: true
 ![](/images/participants-bike.png)
 
 ## Fordele ved at deltage
 
 **To-årigt forløb** Over 2 år får du støtte fra fagpersoner og andre med
+
 type 2-diabetes til blive medicin-fri og skabe varige ændringer af kost
 og motionsvaner.
 
