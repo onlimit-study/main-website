@@ -1,6 +1,6 @@
 ---
-title: "Remission af type 2 diabetes med kost og motion"
-subtitle: "Bliv medicin-fri med kost og motion"
+title: "Remission af type 2-diabetes med kost og motion"
+subtitle: "Bliv medicinfri med kost og motion"
 description: |
   ON LiMiT er verdens største forskningsprojekt, der undersøger, hvordan kost og motion bedst kan fastholde remission af type 2-diabetes.
   
@@ -33,7 +33,7 @@ Classes used for the cards below:
 ### ![](/images/icon-calendar.svg){alt=""} To-årigt forløb
 
 Over 2 år får du støtte fra fagpersoner og andre med
-type 2-diabetes til blive medicin-fri og skabe varige ændringer af kost
+type 2-diabetes til at blive medicinfri og skabe varige ændringer af kost
 og motionsvaner.
 :::
 
@@ -41,15 +41,15 @@ og motionsvaner.
 ### ![](/images/icon-diet.svg){alt=""} Kost
 
 Du får 12 ugers måltidserstatning, leveret mad i 6 uger og får
-diætist vejledning og sparring
+diætistvejledning og sparring.
 :::
 
 ::: {.card .p-4 .g-col-12 .g-col-md-6}
 ### ![](/images/icon-exercise.svg){alt=""} Træning
 
-Du får gratis medlemsskab til et fitnesscenter i 2 år, får
+Du får gratis medlemskab til et fitnesscenter i 2 år, får
 mulighed for at gå på hold specielt for ON LiMiT-deltagere samt
-professionel sparring på din træning
+professionel sparring på din træning.
 :::
 
 ::: {.card .p-4 .g-col-12 .g-col-md-6}
@@ -57,7 +57,7 @@ professionel sparring på din træning
 
 Du får en unik indsigt i din krop og diabetes samt
 viden om hvordan den forbedrer sig med kost og motion gennem detaljerede
-fysiske undersøgelser og tests
+fysiske undersøgelser og tests.
 :::
 :::
 
