@@ -6,6 +6,10 @@ description: |
   
   [Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary} [Læs om forløbet](/deltager/om/index.md){.btn .btn-secondary} [Kontakt os](/kontakt/deltager/index.md){.btn .btn-secondary}
 title-block-banner: true
+format:
+  onlimit-theme-html:
+    grid:
+      body-width: 950px
 toc: false
 ---
 
