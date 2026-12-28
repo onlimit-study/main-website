@@ -3,7 +3,7 @@ title: "Remission af type 2-diabetes med kost og motion"
 subtitle: "Bliv medicinfri med kost og motion"
 description: |
   ON LiMiT er verdens største forskningsprojekt, der undersøger, hvordan kost og motion bedst kan fastholde remission af type 2-diabetes.
-  
+
   [Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary} [Læs om forløbet](/deltager/om/index.md){.btn .btn-secondary} [Kontakt os](/kontakt/deltager/index.md){.btn .btn-secondary}
 title-block-banner: true
 format:
@@ -13,10 +13,9 @@ format:
 toc: false
 ---
 
-:::{.column-screen}
+::: {.column-screen}
 ![Foto: Nationalt Center for Overvægt. Fotograf: Tania Nørgaard](/images/landing-bike1-cropped.jpg){fig-alt="To personer smiler til hinanden, mens de træner i et fitnesscenter" width="100%"}
 :::
-
 
 ## Fordele ved at deltage {.border-bottom-0}
 
@@ -29,40 +28,38 @@ Classes used for the cards below:
 -->
 
 ::: {.grid}
-::: {.card .p-4 .g-col-12 .g-col-md-6}
+::::: {.card .p-4 .g-col-12 .g-col-md-6}
 ### ![](/images/icon-calendar.svg){alt=""} To-årigt forløb
 
-Over 2 år får du støtte fra fagpersoner og andre med
-type 2-diabetes til at blive medicinfri og skabe varige ændringer af kost
-og motionsvaner.
-:::
+Over 2 år får du støtte fra fagpersoner og andre med type 2-diabetes til at
+blive medicinfri og skabe varige ændringer af kost og motionsvaner.
+:::::
 
-::: {.card .p-4 .g-col-12 .g-col-md-6}
+::::: {.card .p-4 .g-col-12 .g-col-md-6}
 ### ![](/images/icon-diet.svg){alt=""} Kost
 
-Du får 12 ugers måltidserstatning, leveret mad i 6 uger og får
-diætistvejledning og sparring.
-:::
+Du får 12 ugers måltidserstatning, leveret mad i 6 uger og får diætistvejledning
+og sparring.
+:::::
 
-::: {.card .p-4 .g-col-12 .g-col-md-6}
+::::: {.card .p-4 .g-col-12 .g-col-md-6}
 ### ![](/images/icon-exercise.svg){alt=""} Træning
 
-Du får gratis medlemskab til et fitnesscenter i 2 år, får
-mulighed for at gå på hold specielt for ON LiMiT-deltagere samt
-professionel sparring på din træning.
-:::
+Du får gratis medlemskab til et fitnesscenter i 2 år, får mulighed for at gå på
+hold specielt for ON LiMiT-deltagere samt professionel sparring på din træning.
+:::::
 
-::: {.card .p-4 .g-col-12 .g-col-md-6}
+::::: {.card .p-4 .g-col-12 .g-col-md-6}
 ### ![](/images/icon-measure.svg){alt=""} Undersøgelser
 
-Du får en unik indsigt i din krop og diabetes samt
-viden om hvordan den forbedrer sig med kost og motion gennem detaljerede
-fysiske undersøgelser og tests.
-:::
+Du får en unik indsigt i din krop og diabetes samt viden om hvordan den
+forbedrer sig med kost og motion gennem detaljerede fysiske undersøgelser og
+tests.
+:::::
 :::
 
 ::: {.text-center style="margin:30px;"}
-[Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary} 
+[Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary}
 :::
 
 ## Mød to af vores deltagere {.border-bottom-0}
@@ -78,26 +75,23 @@ Hør to deltagere fortælle om deres oplevelser med at være med i ON LiMiT.
 -->
 
 ::: {.grid}
-::: {.g-col-12 .g-col-md-6}
-
-
-
-<iframe 
+::::: {.g-col-12 .g-col-md-6}
+<iframe
   class="video-portrait"
-  src="https://region-midtjylland.23video.com/v.ihtml/player.html?token=d924670547bfd09b705beff63e8233b2&source=embed&photo%5fid=134794312" 
+  src="https://region-midtjylland.23video.com/v.ihtml/player.html?token=d924670547bfd09b705beff63e8233b2&source=embed&photo%5fid=134794312"
   title="Deltagerinterview 1"
   allowfullscreen
   loading="lazy">
 </iframe>
-:::
+:::::
 
-::: {.g-col-12 .g-col-md-6}
-<iframe 
+::::: {.g-col-12 .g-col-md-6}
+<iframe
   class="video-portrait"
   src="https://region-midtjylland.23video.com/v.ihtml/player.html?token=a8de1f7b60464569201d45d3111691d8&source=embed&photo%5fid=134794313"
   title="Deltagerinterview 2"
   loading="lazy"
   allowfullscreen>
 </iframe>
-:::
+:::::
 :::
