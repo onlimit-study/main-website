@@ -4,10 +4,10 @@ listing:
   sort-ui: false
   contents: about
   type: grid
-  sort: 
+  sort:
     - "order"
     - "title"
-  fields: 
+  fields:
     - "title"
     - "description"
 aliases:
@@ -15,5 +15,5 @@ aliases:
 lang: en
 ---
 
-This is for internationals interested in knowing more about the ON LiMiT
-study and researchers who wish to collaborate and get access to data.
+This is for internationals interested in knowing more about the ON LiMiT study
+and researchers who wish to collaborate and get access to data.
