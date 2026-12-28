@@ -19,13 +19,18 @@ contributes:
       favicon: favicon/favicon.ico
       page-navigation: true
       navbar:
+        title: false
         pinned: true
-        logo: images/onlimit-apple.png
-        logo-alt: "ON-LiMiT: Main page"
+        background: white
+        foreground: $brand-dark-blue # Defined in _brand.yml
+        logo: images/onlimit.png
+        logo-alt: "ON LiMiT: Main page"
       search:
         location: navbar
         type: textbox
       page-footer:
+        background: $brand-light-blue # Defined in _brand.yml
+        foreground: $brand-dark-blue # Defined in _brand.yml
         right:
           - text: "License: CC BY 4.0"
             href: https://creativecommons.org/licenses/by/4.0/
