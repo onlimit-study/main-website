@@ -13,7 +13,10 @@ format:
 toc: false
 ---
 
-![](/images/participants-bike.png)
+:::{.column-screen}
+![Foto: Nationalt Center for Overvægt. Fotograf: Tania Nørgaard](/images/landing-bike1-cropped.jpg){fig-alt="To personer smiler til hinanden, mens de træner i et fitnesscenter" width="100%"}
+:::
+
 
 ## Fordele ved at deltage
 
