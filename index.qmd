@@ -61,3 +61,7 @@ fysiske undersøgelser og tests
 :::
 :::
 
+::: {.text-center style="margin:30px;"}
+[Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary} 
+:::
+
