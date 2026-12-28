@@ -18,9 +18,7 @@ toc: false
 :::
 
 
-## Fordele ved at deltage
-
-**To-årigt forløb** Over 2 år får du støtte fra fagpersoner og andre med
+## Fordele ved at deltage {.border-bottom-0}
 
 type 2-diabetes til blive medicin-fri og skabe varige ændringer af kost
 og motionsvaner.
