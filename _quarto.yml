@@ -7,6 +7,7 @@ format:
   onlimit-theme-html:
     theme:
       - brand
+      - custom-styles.scss
 
 website:
   title: "ON LiMiT"

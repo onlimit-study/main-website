@@ -1,48 +1,97 @@
 ---
-title: "Remission af type 2 diabetes med kost og motion"
-image: images/study-logo-svg.svg
-title-block-banner: false
-about:
-    template: jolla
-    image-width: 35em
-    image-shape: rounded
-    links:
-      - text: "For deltagere"
-        href: deltager.md
-      - text: "For sundhedsprofessionelle"
-        href: sundhedsprofessionelle.md
-      - text: "Kontakt"
-        href: kontakt.md
-      - text: "About ON LiMiT"
-        href: about.md
+title: "Remission af type 2-diabetes med kost og motion"
+subtitle: "Bliv medicinfri med kost og motion"
+description: |
+  ON LiMiT er verdens største forskningsprojekt, der undersøger, hvordan kost og motion bedst kan fastholde remission af type 2-diabetes.
+
+  [Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary} [Læs om forløbet](/deltager/om/index.md){.btn .btn-secondary} [Kontakt os](/kontakt/deltager/index.md){.btn .btn-secondary}
+title-block-banner: true
+format:
+  onlimit-theme-html:
+    grid:
+      body-width: 950px
+toc: false
 ---
 
-## Bliv medicin-fri med kost og motion
+::: {.column-screen}
+![Foto: Nationalt Center for Overvægt. Fotograf: Tania Nørgaard](/images/landing-bike1-cropped.jpg){fig-alt="To personer smiler til hinanden, mens de træner i et fitnesscenter" width="100%"}
+:::
 
-ON LiMiT er verdens største forskningsprojekt, der undersøger, hvordan
-kost og motion bedst kan fastholde remission af type 2-diabetes.
+## Fordele ved at deltage {.border-bottom-0}
 
-Se om du kan deltage [her](/deltager/tilmelding/index.md)
+<!--
+Classes used for the cards below:
+- .grid: divides the row into 12 columns, with gaps between the cards
+- .p-4: padding on all sides (scale from 0 to 5)
+- .g-col-12: card spans all 12 columns (full width) by default, e.g., on phones
+- .g-col-md-6: card spans 6 of 12 columns (half width) on screens from 768px
+-->
 
-Læs om forløbet [her](/deltager/om/index.md)
+::: {.grid}
+::::: {.card .p-4 .g-col-12 .g-col-md-6}
+### ![](/images/icon-calendar.svg){alt=""} To-årigt forløb
 
-Kontakt os [her](/kontakt/deltager/index.md)
+Over 2 år får du støtte fra fagpersoner og andre med type 2-diabetes til at
+blive medicinfri og skabe varige ændringer af kost og motionsvaner.
+:::::
 
-![](/images/participants-bike.png)
+::::: {.card .p-4 .g-col-12 .g-col-md-6}
+### ![](/images/icon-diet.svg){alt=""} Kost
 
-## Fordele ved at deltage
+Du får 12 ugers måltidserstatning, leveret mad i 6 uger og får diætistvejledning
+og sparring.
+:::::
 
-**To-årigt forløb** Over 2 år får du støtte fra fagpersoner og andre med
-type 2-diabetes til blive medicin-fri og skabe varige ændringer af kost
-og motionsvaner.
+::::: {.card .p-4 .g-col-12 .g-col-md-6}
+### ![](/images/icon-exercise.svg){alt=""} Træning
 
-**Kost** Du får 12 ugers måltidserstatning, leveret mad i 6 uger og får
-diætist vejledning og sparring
+Du får gratis medlemskab til et fitnesscenter i 2 år, får mulighed for at gå på
+hold specielt for ON LiMiT-deltagere samt professionel sparring på din træning.
+:::::
 
-**Træning** Du får gratis medlemsskab til et fitnesscenter i 2 år, får
-mulighed for at gå på hold specielt for ON LiMiT-deltagere samt
-professionel sparring på din træning
+::::: {.card .p-4 .g-col-12 .g-col-md-6}
+### ![](/images/icon-measure.svg){alt=""} Undersøgelser
 
-**Undersøgelser** Du får en unik indsigt i din krop og diabetes samt
-viden om hvordan den forbedrer sig med kost og motion gennem detaljerede
-fysiske undersøgelser og tests
+Du får en unik indsigt i din krop og diabetes samt viden om hvordan den
+forbedrer sig med kost og motion gennem detaljerede fysiske undersøgelser og
+tests.
+:::::
+:::
+
+::: {.text-center style="margin:30px;"}
+[Se, om du kan deltage](/deltager/tilmelding/index.md){.btn .btn-primary}
+:::
+
+## Mød to af vores deltagere {.border-bottom-0}
+
+Hør to deltagere fortælle om deres oplevelser med at være med i ON LiMiT.
+
+<!--
+- class="video-portrait": sizes and centres the portrait video, see custom-styles.scss
+- src: link to the video player on Region Midtjylland's 23video site
+- title: describes the iframe's content to screen readers
+- allowfullscreen: lets the video be opened in full screen
+- loading="lazy": waits to load the video until the user scrolls near it
+-->
+
+::: {.grid}
+::::: {.g-col-12 .g-col-md-6}
+<iframe
+  class="video-portrait"
+  src="https://region-midtjylland.23video.com/v.ihtml/player.html?token=d924670547bfd09b705beff63e8233b2&source=embed&photo%5fid=134794312"
+  title="Deltagerinterview 1"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+:::::
+
+::::: {.g-col-12 .g-col-md-6}
+<iframe
+  class="video-portrait"
+  src="https://region-midtjylland.23video.com/v.ihtml/player.html?token=a8de1f7b60464569201d45d3111691d8&source=embed&photo%5fid=134794313"
+  title="Deltagerinterview 2"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+:::::
+:::
